@@ -1,6 +1,8 @@
 # Kategóriateszt, 4 hetes döntés (2026-11-28)
 
-**Javaslat:** az elsődleges kategória maradjon "Lézeres szőrtelenítés". A 11-16-i döntésed ez volt, és a 4 hetes rács nem ad okot a felülírására. A döntési szabály formálisan visszaállítást jelez, de a nullpontot (10-31) más IP-helyről mértük, mint a 11-16-i és a mai rácsot, így a szabály számai nem vethetők össze. A helytől független jel a GSC: a szempilla- és szemöldök-kifejezéseken a kezdőlap megjelenése októberről novemberre csökkent, a lézeren kicsit nőtt. Ezt neked kell mérlegelned. Mérőfeladatként a profilhoz nem nyúltam.
+**Javaslat:** az elsődleges kategória maradjon "Lézeres szőrtelenítés", mert a küszöbök formális sérülése a más IP-helyről mért nullpont miatt nem döntő.
+
+A 11-16-i döntésed is a megtartás volt. A helytől független jel a GSC: a szempilla- és szemöldök-kifejezéseken a kezdőlap megjelenése októberről novemberre csökkent, a lézeren kicsit nőtt (3. és 4. szakasz). Ezt neked kell mérlegelned. Mérőfeladatként a profilhoz nem nyúltam.
 
 ## 1. Ellenőrzés a Térkép-adatlapon
 
@@ -22,13 +24,13 @@
 | szemöldök laminálás | 5 / 15 / 23 | 0 / 0 / 1 | 0 / 0 / 4 | ≥ 12 | sérül |
 | kozmetikus zugló | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 | | |
 | Natural Beauty Kft. a top 5-ben (kozmetikus zugló) | 15 | 0 | 0 | | |
-| FRU és Natural Beauty együtt a top 5-ben (mind a 6 kulcsszó) | 0 | 0 | 0 | | |
+| FRU és Natural Beauty együtt a top 5-ben (mind a 6 kulcsszó) | 0 (a 4 kozmetikai/lézer kulcsszón 0/104) | 0 | 0/156 | | |
 
 Mit mond és mit nem:
 
 - A nullponthoz mért csökkenés zöme mérőhely-eltolódás. Ezt már a 11-16-i riport is kimutatta (`FRUBEAUTY-LEZER-TERKEP-TOP3-2026-11-16.md`): a kijelentkezett Térkép a mérőgép IP-helyéhez húzza a listát, a `@lat,lng` nézettől függetlenül.
 - Az azonos helyű összevetés (11-16 és 11-28) stabil vagy enyhén javuló: lézer "listán" 6 → 8, intim 17 → 22, szemöldök 1 → 4, szempilla 0 → 1, a top 3-ak lényegében változatlanok (lézer 6 → 5).
-- A szalon saját környékén (Egressy, r2c2, r2c3, r3c2, r3c3 pont) FRU lézerre 4-8., intimre 2-6., szemöldök laminálásra 6-12. Szempilla liftingre egyetlen pont (r2c2, 14.) hozza a listán.
+- A szalon saját környékén (Egressy, r2c2, r2c3, r3c2, r3c3 pont) FRU lézerre 4-8., intimre 2-6., szemöldök laminálásra 6-12. (az r3c2 ponton nincs a listán). Szempilla liftingre egyetlen pont (r2c2, 14.) hozza a listán.
 - A Natural Beauty 10-31-én 15 ponton volt a "kozmetikus zugló" top 5-ben, most sehol. Ez is a mérőhely eltolódásának tűnik (1141 körül Silva, Beauty Studio Zugló by Alexa és Sencha vezet), nem a FRU-profil hatásának.
 
 ## 3. GSC: a kezdőlap megjelenései (helytől független)
@@ -60,7 +62,7 @@ Maradás mellett:
 
 Visszaállítás mellett:
 - A GSC-ben a szempilla/szemöldök kezdőlap-megjelenés 60-75%-kal esett, és ez nem függ a mérőgép helyétől. A térképes kifejezések közül ez a legerősebb helyfüggetlen jel.
-- A pénzt ma a szempilla és a szemöldök hozza; a lézeres nyereség megjelenésben ennek kb. a huszada.
+- Megjelenésben a lézeres nyereség (kb. +10) a szempilla/szemöldök kezdőlapos veszteségének (kb. -200) a huszada.
 
 A mostani adatból nem dönthető el tisztán, mennyi a GSC-esésből a kategória hatása és mennyi az évszakos ingadozás vagy a blog-átrendeződés. Egy kontroll a Cégprofil Teljesítmény lapja (október vs. teljes november), ezt 12-02 után érdemes kiolvasni.
 
