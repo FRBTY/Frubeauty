@@ -533,7 +533,7 @@ export const faqs = [
   // megközelítést. A közlekedési adat ugyanaz, mint a SiteContact blokkban.
   {
     q: 'Hol van a szalon, és honnan könnyű odajutni?',
-    a: 'Zuglóban, a XIV. kerületben: 1143 Budapest, Egressy út 16. Az Örs vezér tere felől az M2-vel és a 77-es trolival 18 perc. Jár erre az 1-es villamos és a 75-ös troli is, így a Hungária körút és a Kerepesi út felől is egyszerű. Parkolni a helyszínen lehet, fizetős.',
+    a: 'Zuglóban, a XIV. kerületben: 1149 Budapest, Egressy út 16. Az Örs vezér tere felől az M2-vel és a 77-es trolival 18 perc. Jár erre az 1-es villamos és a 75-ös troli is, így a Hungária körút és a Kerepesi út felől is egyszerű. Parkolni a helyszínen lehet, fizetős.',
   },
 ];
 

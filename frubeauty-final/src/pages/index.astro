@@ -102,7 +102,7 @@ const testimonials = [
 // pontos fej-kulcsszavait („szempilla lifting”, „szemöldök laminálás”).
 const faqs = [
   { q: 'Hogyan tudok időpontot foglalni?', a: 'Online, a Notino felületén, a nap bármely szakában — a szabad időpontok valós időben látszanak. Ha bizonytalan vagy, melyik kezelés való neked, írj Instagramon vagy e-mailben, és segítek választani.' },
-  { q: 'Hol talállak meg, és mikor vagy nyitva?', a: '1143 Budapest, Egressy út 16. — Zuglóban, a XIV. kerületben. Hétfőtől péntekig 8:00–19:00, szombaton 8:00–13:00, vasárnap zárva.' },
+  { q: 'Hol talállak meg, és mikor vagy nyitva?', a: '1149 Budapest, Egressy út 16. — Zuglóban, a XIV. kerületben. Hétfőtől péntekig 8:00–19:00, szombaton 8:00–13:00, vasárnap zárva.' },
   { q: 'Mi történik az első alkalommal?', a: 'A kezelés előtt körülbelül 10 percet beszélgetünk arról, mit szeretnél és mire van szüksége a bőrödnek. Csak utána kezdünk, hogy a kezelés az aktuális bőrállapotodhoz igazodjon.' },
   { q: 'Egyszerre több kezelést is kérhetek?', a: 'Igen. A leggyakoribb kombináció a pilla- és szemöldökkezelés együtt: Teljes Tekintet csomagban 18 000 Ft a külön 23 000 Ft helyett, nagyjából 120 perc alatt.' },
   { q: 'Le lehet mondani az időpontot?', a: 'Igen, 24 órával az időpont előtt bármikor díjmentesen.' },
@@ -140,7 +140,7 @@ const homepageFaqSchema = {
 
 <Layout
   title="Kozmetikus Zugló · Szempilla & Szemöldök ★5,0 | FRUBEAUTY"
-  description="★5,0 · 70+ értékelés · Szemöldök laminálás, formázás és festés, szempilla lifting és Janssen arckezelés Zuglóban (Budapest, XIV.). 11.000 Ft-tól → Foglalj online!"
+  description="★5,0 · 80+ értékelés · Szemöldök laminálás, formázás és festés, szempilla lifting és Janssen arckezelés Zuglóban (Budapest, XIV.). 11.000 Ft-tól → Foglalj online!"
   additionalSchemas={[homepageFaqSchema]}
   preloadImage="/media/hero-poster.avif"
 >
@@ -192,7 +192,7 @@ const homepageFaqSchema = {
             bizonyíték — miközben ez az oldal legnagyobb kontrasztú (~15:1),
             legelőrébb olvasott eleme. A márkanév a fejléc logójában amúgy is ott
             van fölötte, a pontos cím pedig a hero bekezdésében és a lap alján is.
-            Ide az kerül, amiért a látogató marad: az értékelés. A „70+"
+            Ide az kerül, amiért a látogató marad: az értékelés. A „80+"
             szándékosan kerekített lefelé — a pontos szám hetente nő, egy beégetett
             érték hónapok múlva alulmérné a szalont.
             NEM link: a hero tetejéről nem küldünk el senkit. Az ellenőrizhető,
@@ -204,7 +204,7 @@ const homepageFaqSchema = {
               teljes blokk függőleges közepére, külön „sorba" került volna. */}
           <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" class="inline-block align-[-1px] mr-1.5" aria-hidden="true">
             <path d="M12 2l2.39 7.36H22l-6.18 4.49L18.21 22 12 17.5 5.79 22l2.39-8.15L2 9.36h7.61z" />
-          </svg>5,0 · 70+ Google-értékelés · Budapest, Zugló
+          </svg>5,0 · 80+ Google-értékelés · Budapest, Zugló
         </p>
         {/* Message match a Title-lel ("Kozmetikus Zugló · Szempilla Stylist"): a korábbi
             H1 ("Ébredj minden nap tökéletes bőrrel…") nulla kulcsszót vitt, így aki
@@ -291,7 +291,7 @@ const homepageFaqSchema = {
     items={[
       { value: 'Janssen', label: 'Cosmetics termékek' },
       { value: '1 vendég', label: 'egy időpontban' },
-      { value: 'Egressy út 16.', label: '1143 Budapest →', href: config.mapsUrl },
+      { value: 'Egressy út 16.', label: '1149 Budapest →', href: config.mapsUrl },
     ]}
   />
 
@@ -596,7 +596,7 @@ const homepageFaqSchema = {
   {/* Telefonon a fejléc foglalás gombja nem renderel (NavBar.tsx:147), és a
       fejléc lefelé görgetéskor el is tűnik — a hero és a kapcsolat-szekció
       között eddig nem volt látható CTA. Lásd StickyBookBar.astro. */}
-  <StickyBookBar eyebrow="★ 5,0 · 70+ értékelés" price="Szabad időpontok" cta="Megnézem" />
+  <StickyBookBar eyebrow="★ 5,0 · 80+ értékelés" price="Szabad időpontok" cta="Megnézem" />
 
   <CookieBanner client:idle />
 

@@ -400,7 +400,7 @@ export function WeddingPlanner() {
       ...plan.map((s) => `${huDate.format(s.when)} (${huWeekday.format(s.when)}) — ${s.title}`),
       '',
       `A hátralévő alkalmak ára: ${formatPrice(pricing.total)}`,
-      'FRUBEAUTY · 1143 Budapest, Egressy út 16. · frubeauty.com/eskuvoi-szepsegnaptar/',
+      'FRUBEAUTY · 1149 Budapest, Egressy út 16. · frubeauty.com/eskuvoi-szepsegnaptar/',
     ];
     return lines.join('\n');
   }, [plan, weddingDate, pricing.total]);
