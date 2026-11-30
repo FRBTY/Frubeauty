@@ -3,7 +3,8 @@
 
 ## Kanonikus üzleti adatok
 Ezek a hivatalos, elsődleges adatok. A Google Business Profile, a weboldal és
-minden katalógus-listázás ugyanezt a szöveget használja, karakterre azonosan.
+minden katalógus-listázás számára ez a hivatkozási alap: karakterre azonosan
+ezt a szöveget kell használni.
 
 - Név: FRUBEAUTY – Pecze-Kovács Fruzsina Kozmetikus
 - Márkanév írásmódja: FRUBEAUTY (egy szó, csupa nagybetű)
@@ -17,7 +18,8 @@ minden katalógus-listázás ugyanezt a szöveget használja, karakterre azonosa
 - Koordináták: 47.5058846, 19.1024696
 - Elsődleges kategória: Szépségszalon
 - További kategóriák: Kozmetikus, Szemöldökszalon, Szempillaszalon, Sminkmester
-- Utolsó frissítés: 2026-09-29 (az árak a Notino foglalási felületével egyeztetve)
+- Utolsó frissítés: 2026-11-30 (az irányítószám az éles oldalon ellenőrizve
+  2026-11-29-én; az árak a Notino foglalási felületével 2026-09-29-én)
 - Nyelv: magyar
 - Fizetés: készpénz, bankkártya · pénznem: HUF
 - Ellátott terület: Budapest XIV. kerület (Zugló) és egész Budapest;

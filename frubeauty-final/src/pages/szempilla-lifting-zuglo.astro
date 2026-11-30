@@ -24,7 +24,7 @@ import BeforeAfter from '../components/BeforeAfter.astro';
 import { CookieBanner } from '../components/CookieBanner';
 import { HeroMedia } from '../components/HeroMedia';
 import { PriceList } from '../components/PriceList';
-import { siteConfig, relFor } from '../config/site';
+import { siteConfig, relFor, PRICE_VALID_UNTIL } from '../config/site';
 import { videoObjectSchema } from '../config/videos';
 
 const services = [
@@ -232,7 +232,7 @@ const serviceSchemas = [
       price: '12000',
       priceCurrency: 'HUF',
       availability: 'https://schema.org/InStock',
-      priceValidUntil: '2026-12-31',
+      priceValidUntil: PRICE_VALID_UNTIL,
     },
   },
 ];
@@ -301,8 +301,8 @@ const serviceSchemas = [
           <h2 class="font-display font-light leading-[1.1] tracking-tight text-cream" style="font-size: clamp(1.875rem, 4vw, 3rem);">A szemek szépségére <em class="display">specializálódtam</em>.</h2>
         </Reveal>
         <Reveal client:visible as="div" className="lg:col-span-7 space-y-5 text-creamSoft leading-[1.7] text-[16px] sm:text-[17px]" delay={0.1}>
-          <p>Kifejezetten a pillákra és a szemöldökre specializálódtam — arra, hogy a saját szempilláid ébredés után is úgy nézzenek ki, mintha ki lennél sminkelve. <span class="text-cream">Koreai lash lift technikával</span>, ragasztó nélkül.</p>
-          <p>A zuglói szalonomban egyszerre csak <span class="text-gold font-medium">egy vendéget</span> fogadok. A ~75 perc a tiéd, nyugodt tempóban — az eredményt pedig a tükörnél fogod igazán értékelni.</p>
+          <p>Kifejezetten a pillákra és a szemöldökre specializálódtam — arra, hogy a saját szempilláid ébredés után is úgy nézzenek ki, mintha ki lennél sminkelve. <span class="text-cream">Koreai lash lift technikával</span>, ragasztó nélkül. A FRUBEAUTY egy zuglói kozmetika (1149 Budapest, Egressy út 16.), ahol Pecze-Kovács Fruzsina kozmetikus végzi a kezeléseket.</p>
+          <p>A szalonomban egyszerre csak <span class="text-gold font-medium">egy vendéget</span> fogadok. A ~75 perc a tiéd, nyugodt tempóban — az eredményt pedig a tükörnél fogod igazán értékelni.</p>
         </Reveal>
       </div>
     </div>

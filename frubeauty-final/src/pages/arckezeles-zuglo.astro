@@ -17,7 +17,7 @@ import RiskReversal from '../components/RiskReversal.astro';
 import StickyBookBar from '../components/StickyBookBar.astro';
 import { CookieBanner } from '../components/CookieBanner';
 import { HeroMedia } from '../components/HeroMedia';
-import { siteConfig, relFor } from '../config/site';
+import { siteConfig, relFor, PRICE_VALID_UNTIL } from '../config/site';
 
 const priceCategories = [
   { eyebrow: 'Anti-aging · signature', title: 'A legkomplexebb kezelés.', items: [
@@ -119,7 +119,7 @@ const arcServiceSchema = {
     highPrice: '21500',
     priceCurrency: 'HUF',
     availability: 'https://schema.org/InStock',
-    priceValidUntil: '2026-12-31',
+    priceValidUntil: PRICE_VALID_UNTIL,
   },
 };
 

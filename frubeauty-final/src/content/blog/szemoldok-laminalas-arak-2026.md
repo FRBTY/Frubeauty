@@ -1,19 +1,19 @@
 ---
 title: "Szemöldök laminálás ára 2026 — mitől függ, hogy mennyi?"
-excerpt: "Budapesten 7 000 és 13 000 Ft között bármi lehet, és a különbség majdnem mindig ugyanabból jön: mit számolnak külön. Négy tétel, ami benne van az árban vagy nincs — és mire kérdezz rá."
+excerpt: "Öt budapesti szalon árlistája szerint a listaár 6 800–15 000 Ft, a végösszeg 8 600–20 000 Ft — a különbség mindig ugyanabból jön: mit számolnak külön. Négy tétel, ami benne van vagy nincs."
 category: "Szemöldök"
 readingMinutes: 7
 publishedAt: 2026-06-08
-updatedAt: 2026-09-29
+updatedAt: 2026-11-30
 cover: "/img/szemoldok-laminalas-budapest-egressy-ut-frubeauty-munka.webp"
 coverWidth: 1200
 coverHeight: 1800
 coverAlt: "Szemöldök laminálás munka — előtte/utána, FRUBEAUTY Zugló"
 metaTitle: "Szemöldök laminálás árak 2026: mitől 7 és mitől 13 ezer?"
-metaDescription: "Budapesten 7 000 és 13 000 Ft között mozog a szemöldök laminálás ára. Négy tétel dönti el az árat: formázás, festés, utóápolás és a kezelés ideje."
+metaDescription: "Budapesten a szemöldök laminálás listaára 6 800–15 000 Ft, a végösszeg 8 600–20 000 Ft. Négy tétel dönti el az árat: formázás, festés, utóápolás, időtartam."
 ---
 
-Budapesten a szemöldök laminálás listaára jellemzően **7 000 és 13 000 Ft** között mozog — a végösszeg viszont ennél feljebb is mehet, és a különbség majdnem mindig ugyanabból jön: **mit számolnak külön.** A meghirdetett ár sok helyen csak maga a laminálás — a formázás és a festés külön tétel, így a végösszeg csak a székben derül ki. Nálam Zuglóban **11 000 Ft** a teljes kezelés, és mind a három benne van. Lent tételesen: mi tartozik az árba, mire kérdezz rá, ha valahol feltűnően olcsó, és mikor elég az 5 000 Ft-os változat.
+Budapesten a szemöldök laminálás listaára **6 800 és 15 000 Ft** között mozog — a végösszeg viszont ennél feljebb is mehet, akár **20 000 Ft**-ig, és a különbség majdnem mindig ugyanabból jön: **mit számolnak külön.** A meghirdetett ár sok helyen csak maga a laminálás — a formázás és a festés külön tétel, így a végösszeg csak a székben derül ki. Nálam Zuglóban **11 000 Ft** a teljes kezelés, és mind a három benne van. Lent tételesen: mi tartozik az árba, mire kérdezz rá, ha valahol feltűnően olcsó, és mikor elég az 5 000 Ft-os változat.
 
 ## Szemöldök-árak egy táblázatban
 
@@ -65,9 +65,9 @@ A két eljárás részletes összevetését a [szemöldök laminálás vs. micro
 
 ## Olcsó szemöldök laminálás — mire figyelj?
 
-A szemöldök laminálás ára Budapesten jellemzően 7 000 és 13 000 Ft között van. Ha valahol feltűnően olcsó, három dolgot érdemes rákérdezni, mielőtt foglalsz:
+A szemöldök laminálás listaára Budapesten 6 800 és 15 000 Ft között van, a végösszeg pedig 8 600 és 20 000 Ft között. Ha valahol feltűnően olcsó, három dolgot érdemes rákérdezni, mielőtt foglalsz:
 
-- **Benne van-e a formázás és a festés?** Sok helyen a meghirdetett ár csak a laminálás. A formázás és a festés külön tétel, és a végén ott a 11–12 000 Ft. Nálam mind a három egy árban van.
+- **Benne van-e a formázás és a festés?** Sok helyen a meghirdetett ár csak a laminálás. A formázás és a festés külön tétel, és a végösszeg emiatt 1 800–5 000 Ft-tal feljebb kerül. Nálam mind a három egy árban van.
 - **Mennyi ideig hat az anyag?** A laminálás lágyító szerrel nyitja meg a szálat, majd rögzíti. Ha túl sokáig hat, a szemöldökszál töredezik, fakó lesz. A koreai rendszerrel ez kontrollált.
 - **Van-e konzultáció?** A forma a szemöldöknél nem mindegy — az arcformádhoz és a szálaid irányához kell igazítani. Egy gyors, sablonos „mindenkinek ugyanaz" forma pont a lényeget hagyja ki.
 
@@ -95,4 +95,4 @@ Igen, és kíméletesebb is: a microblading féltartós tetoválás, 1–2 évig
 
 A teljes szolgáltatás, a csomagok és a foglalás az [árak és foglalás](/szemoldok-laminalas-zuglo/) oldalon érhető el.
 
-*Frissítve: 2026. szeptember. Az árak tájékoztató jellegűek — az aktuális árlistát a foglalási oldalon találod.*
+*Frissítve: 2026. november (a budapesti árfelmérés 2026. szeptemberi). Az árak tájékoztató jellegűek — az aktuális árlistát a foglalási oldalon találod.*

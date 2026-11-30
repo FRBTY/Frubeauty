@@ -162,3 +162,14 @@ interface RecencyProof {
 export const recencyProof: RecencyProof = {
   enabled: true,
 };
+
+/**
+ * Az OSSZES nem-lezeres Offer / AggregateOffer utolso ervenyes napja.
+ * Az arlista 2027-01-05-en cserelodik (FRUBEAUTY-ARAZAS-2027.md: atlag +8%,
+ * szolgaltatasonkent 0-20%, es aznap elesedik a Notinon es a honlapon is),
+ * ezert a MAI arak utolso ervenyes napja 2027-01-04. Arcserekor ezt a datumot
+ * is leptetni kell, kulonben a Google kiveszi az arat a rich resultbol.
+ * A lezeres oldalak NEM ezt hasznaljak: ott 2027-03-01-tol el az uj arlista,
+ * a datum a src/data/lezer.ts-ben van (PRICE_VALID_UNTIL = '2027-02-28').
+ */
+export const PRICE_VALID_UNTIL = '2027-01-04';

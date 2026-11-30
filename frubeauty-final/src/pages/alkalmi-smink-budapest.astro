@@ -36,7 +36,7 @@ import BookingAssurance from '../components/BookingAssurance.astro';
 import StickyBookBar from '../components/StickyBookBar.astro';
 import { CookieBanner } from '../components/CookieBanner';
 import { HeroMedia } from '../components/HeroMedia';
-import { siteConfig, relFor } from '../config/site';
+import { siteConfig, relFor, PRICE_VALID_UNTIL } from '../config/site';
 
 const priceItems = [
   { name: 'Alkalmi smink', duration: '60–75 perc', description: 'Bálra, ballagásra, szalagavatóra, születésnapra vagy keresztelőre — fotókész és tartós smink, ami egész nap a helyén marad.', price: '15 000 Ft' },
@@ -132,7 +132,7 @@ const serviceSchema = {
     highPrice: '20000',
     priceCurrency: 'HUF',
     availability: 'https://schema.org/InStock',
-    priceValidUntil: '2026-12-31',
+    priceValidUntil: PRICE_VALID_UNTIL,
   },
   hasOfferCatalog: {
     '@type': 'OfferCatalog',

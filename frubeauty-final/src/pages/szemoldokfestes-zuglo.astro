@@ -28,7 +28,7 @@ import TrustBar from '../components/TrustBar.astro';
 import BookingAssurance from '../components/BookingAssurance.astro';
 import StickyBookBar from '../components/StickyBookBar.astro';
 import { CookieBanner } from '../components/CookieBanner';
-import { siteConfig, relFor } from '../config/site';
+import { siteConfig, relFor, PRICE_VALID_UNTIL } from '../config/site';
 
 const priceItems = [
   { name: 'Szemöldök formázás és festés', duration: '55 perc', description: 'A felesleges szálak kiszedése, az arcodhoz illő forma kialakítása és tartós festés egy alkalommal.', price: '6 000 Ft' },
@@ -85,7 +85,7 @@ const serviceSchema = {
     highPrice: '8000',
     priceCurrency: 'HUF',
     availability: 'https://schema.org/InStock',
-    priceValidUntil: '2026-12-31',
+    priceValidUntil: PRICE_VALID_UNTIL,
   },
   hasOfferCatalog: {
     '@type': 'OfferCatalog',

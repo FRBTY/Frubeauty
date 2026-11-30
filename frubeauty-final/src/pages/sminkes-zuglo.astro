@@ -46,7 +46,7 @@ import StickyBookBar from '../components/StickyBookBar.astro';
 import { CookieBanner } from '../components/CookieBanner';
 import { HeroMedia } from '../components/HeroMedia';
 import { ScrollVideo } from '../components/ScrollVideo';
-import { siteConfig, relFor } from '../config/site';
+import { siteConfig, relFor, PRICE_VALID_UNTIL } from '../config/site';
 import { videoObjectSchema } from '../config/videos';
 
 const priceCategories = [
@@ -176,7 +176,7 @@ const sminkServiceSchema = {
     highPrice: '51000',
     priceCurrency: 'HUF',
     availability: 'https://schema.org/InStock',
-    priceValidUntil: '2026-12-31',
+    priceValidUntil: PRICE_VALID_UNTIL,
   },
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
