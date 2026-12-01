@@ -1,0 +1,805 @@
+{
+ "date": "2026-12-01",
+ "baseline": "baseline-2026-10-31-lezer.json",
+ "method": "GSC API service account (sc-domain:frubeauty.com); GA4 API property 533860004; elo Google SERP es Terkep a beepitett bongeszobol, cookie elutasitva",
+ "windows": {
+  "gsc_test": "2026-11-01..2026-11-28",
+  "gsc_ctrl": "2026-10-01..2026-10-28",
+  "ga4": "2026-10 es 2026-11 teljes honap"
+ },
+ "gsc": {
+  "lezer_pages": {
+   "oct": [
+    {
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "clicks": 4,
+     "impr": 329,
+     "pos": 5.0
+    },
+    {
+     "page": "/lezeres-szortelenites-budapest/",
+     "clicks": 3,
+     "impr": 70,
+     "pos": 25.8
+    },
+    {
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "clicks": 0,
+     "impr": 220,
+     "pos": 6.7
+    },
+    {
+     "page": "/blog/lezeres-szortelenites-vagy-gyantazas/",
+     "clicks": 0,
+     "impr": 43,
+     "pos": 7.2
+    }
+   ],
+   "nov": [
+    {
+     "page": "/blog/pcos-arcszorzet-lezeres-szortelenites/",
+     "clicks": 5,
+     "impr": 44,
+     "pos": 5.9
+    },
+    {
+     "page": "/lezeres-szortelenites-budapest/",
+     "clicks": 5,
+     "impr": 124,
+     "pos": 30.9
+    },
+    {
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "clicks": 4,
+     "impr": 364,
+     "pos": 6.2
+    },
+    {
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "clicks": 4,
+     "impr": 474,
+     "pos": 4.4
+    },
+    {
+     "page": "/blog/lezeres-szortelenites-elott-utan/",
+     "clicks": 2,
+     "impr": 39,
+     "pos": 4.9
+    },
+    {
+     "page": "/blog/ipl-vagy-dioda-lezer/",
+     "clicks": 0,
+     "impr": 32,
+     "pos": 5.3
+    },
+    {
+     "page": "/blog/lezeres-szortelenites-vagy-gyantazas/",
+     "clicks": 0,
+     "impr": 28,
+     "pos": 10.5
+    }
+   ]
+  },
+  "home": {
+   "oct": {
+    "clicks": 82,
+    "impr": 1552,
+    "pos": 4.5
+   },
+   "nov": {
+    "clicks": 60,
+    "impr": 1213,
+    "pos": 4.9
+   }
+  },
+  "money_page_nov_1_29_daily_sum": {
+   "impr": 127,
+   "clicks": 5,
+   "days": 29
+  },
+  "query_regex": "l[eé]z[eé]r|sz[oőö]rtelen|intim|bikini|dióda|dioda|soprano|végleges|vegleges",
+  "query_page": {
+   "oct": [
+    {
+     "q": "budapest lézeres szőrtelenítés",
+     "page": "/",
+     "c": 1,
+     "i": 1,
+     "p": 2
+    },
+    {
+     "q": "lézeres szőrtelenítés",
+     "page": "/",
+     "c": 1,
+     "i": 15,
+     "p": 2.8
+    },
+    {
+     "q": "lézeres szőrtelenítés hány alkalom",
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "c": 1,
+     "i": 7,
+     "p": 7.1
+    },
+    {
+     "q": "bikinivonal lézeres szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 2
+    },
+    {
+     "q": "diodalezeres szortelenites",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 1,
+     "p": 78
+    },
+    {
+     "q": "dióda lézeres szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 4,
+     "p": 3.8
+    },
+    {
+     "q": "dióda lézeres szőrtelenítés budapest",
+     "page": "/",
+     "c": 0,
+     "i": 3,
+     "p": 1.3
+    },
+    {
+     "q": "dióda lézeres szőrtelenítés hány alkalom",
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "c": 0,
+     "i": 5,
+     "p": 7.2
+    },
+    {
+     "q": "dióda lézeres szőrtelenítés ára",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 3,
+     "p": 1
+    },
+    {
+     "q": "dióda lézeres szőrtelenítés árak",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 6,
+     "p": 1
+    },
+    {
+     "q": "elysion pro lézeres szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 5
+    },
+    {
+     "q": "intim lézeres szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 2
+    },
+    {
+     "q": "intim szortelenites",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 3
+    },
+    {
+     "q": "intim szörtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 2
+    },
+    {
+     "q": "intim szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 4,
+     "p": 3.8
+    },
+    {
+     "q": "lezeres szortelenites budapest",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 1,
+     "p": 79
+    },
+    {
+     "q": "lézeres arckezelés",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 3
+    },
+    {
+     "q": "lézeres szőrtelenítés",
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "c": 0,
+     "i": 5,
+     "p": 5.6
+    },
+    {
+     "q": "lézeres szőrtelenítés",
+     "page": "/rolam/",
+     "c": 0,
+     "i": 2,
+     "p": 2.5
+    },
+    {
+     "q": "lézeres szőrtelenítés budapest",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 1
+    },
+    {
+     "q": "lézeres szőrtelenítés budapest",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 10,
+     "p": 64.6
+    },
+    {
+     "q": "lézeres szőrtelenítés hány alkalom szükséges",
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "c": 0,
+     "i": 2,
+     "p": 21
+    },
+    {
+     "q": "lézeres szőrtelenítés hány éves kortól",
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "c": 0,
+     "i": 1,
+     "p": 27
+    },
+    {
+     "q": "lézeres szőrtelenítés mellékhatásai",
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "c": 0,
+     "i": 1,
+     "p": 5
+    },
+    {
+     "q": "lézeres szőrtelenítés tanácsadás budapest",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 4,
+     "p": 74.2
+    },
+    {
+     "q": "lézeres szőrtelenítés ár",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 1,
+     "p": 25
+    },
+    {
+     "q": "lézeres szőrtelenítés ára",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 3,
+     "p": 23
+    },
+    {
+     "q": "lézeres szőrtelenítés árak",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 3
+    },
+    {
+     "q": "lézeres szőrtelenítés árak",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 13,
+     "p": 21.2
+    },
+    {
+     "q": "mennyibe kerül a lézeres szőrtelenítés",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 3,
+     "p": 9.7
+    },
+    {
+     "q": "mennyibe kerül a végleges szőrtelenítés",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 1,
+     "p": 1
+    },
+    {
+     "q": "tartós szőrtelenítés árak",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 1,
+     "p": 25
+    },
+    {
+     "q": "végleges lézeres szőrtelenítés árak",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 1,
+     "p": 12
+    },
+    {
+     "q": "végleges lézeres szőrtelenítés árak",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 1,
+     "p": 78
+    },
+    {
+     "q": "végleges szőrtelenítés",
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "c": 0,
+     "i": 1,
+     "p": 4
+    },
+    {
+     "q": "végleges szőrtelenítés budapest",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 3,
+     "p": 56.7
+    },
+    {
+     "q": "végleges szőrtelenítés ára",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 1,
+     "p": 7
+    },
+    {
+     "q": "végleges szőrtelenítés árak",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 2,
+     "p": 26.5
+    },
+    {
+     "q": "végleges szőrtelenítés árak",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 1,
+     "p": 58
+    }
+   ],
+   "nov": [
+    {
+     "q": "lézeres szőrtelenítés",
+     "page": "/",
+     "c": 1,
+     "i": 30,
+     "p": 3.1
+    },
+    {
+     "q": "bikini",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 1,
+     "p": 2
+    },
+    {
+     "q": "dióda lézeres szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 5,
+     "p": 3.2
+    },
+    {
+     "q": "dióda lézeres szőrtelenítés budapest",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 2
+    },
+    {
+     "q": "dióda lézeres szőrtelenítés ára",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 14,
+     "p": 1.4
+    },
+    {
+     "q": "dióda lézeres szőrtelenítés árak",
+     "page": "/",
+     "c": 0,
+     "i": 2,
+     "p": 2
+    },
+    {
+     "q": "dióda lézeres szőrtelenítés árak",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 16,
+     "p": 1.2
+    },
+    {
+     "q": "diódalézeres szőrtelenítés budapest",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 8,
+     "p": 54.5
+    },
+    {
+     "q": "diódalézeres szőrtelenítés nőknek",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 17
+    },
+    {
+     "q": "intim lézeres szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 3,
+     "p": 4
+    },
+    {
+     "q": "intim szortelenites",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 3
+    },
+    {
+     "q": "intim szörtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 3
+    },
+    {
+     "q": "intim szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 3,
+     "p": 4
+    },
+    {
+     "q": "intim16",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 1,
+     "p": 32
+    },
+    {
+     "q": "lezeres szortelenites",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 1,
+     "p": 2
+    },
+    {
+     "q": "lezeres szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 4
+    },
+    {
+     "q": "lézeres arc szőrtelenítés ára",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 1,
+     "p": 12
+    },
+    {
+     "q": "lézeres intim szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 3
+    },
+    {
+     "q": "lézeres intim szőrtelenítés",
+     "page": "/rolam/",
+     "c": 0,
+     "i": 1,
+     "p": 3
+    },
+    {
+     "q": "lézeres szőrtelenítés",
+     "page": "/rolam/",
+     "c": 0,
+     "i": 1,
+     "p": 3
+    },
+    {
+     "q": "lézeres szőrtelenítés budapest",
+     "page": "/",
+     "c": 0,
+     "i": 2,
+     "p": 1
+    },
+    {
+     "q": "lézeres szőrtelenítés budapest",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 21,
+     "p": 67.6
+    },
+    {
+     "q": "lézeres szőrtelenítés hány alkalom",
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "c": 0,
+     "i": 1,
+     "p": 4
+    },
+    {
+     "q": "lézeres szőrtelenítés meddig tart",
+     "page": "/blog/lezeres-szortelenites-hany-alkalom/",
+     "c": 0,
+     "i": 1,
+     "p": 10
+    },
+    {
+     "q": "lézeres szőrtelenítés vélemények",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 3
+    },
+    {
+     "q": "lézeres szőrtelenítés ár",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 12,
+     "p": 9.5
+    },
+    {
+     "q": "lézeres szőrtelenítés ára",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 12,
+     "p": 5.8
+    },
+    {
+     "q": "lézeres szőrtelenítés ára",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 1,
+     "p": 42
+    },
+    {
+     "q": "lézeres szőrtelenítés árak",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 3
+    },
+    {
+     "q": "lézeres szőrtelenítés árak",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 22,
+     "p": 20.7
+    },
+    {
+     "q": "lézeres szőrtelenítés árak",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 1,
+     "p": 64
+    },
+    {
+     "q": "mennyibe kerül a lézeres szőrtelenítés",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 7,
+     "p": 7.9
+    },
+    {
+     "q": "szőrtelenítés",
+     "page": "/",
+     "c": 0,
+     "i": 1,
+     "p": 5
+    },
+    {
+     "q": "végleges szőrtelenítés",
+     "page": "/lezeres-szortelenites-budapest/",
+     "c": 0,
+     "i": 2,
+     "p": 31.5
+    },
+    {
+     "q": "végleges szőrtelenítés ár",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 5,
+     "p": 36.2
+    },
+    {
+     "q": "végleges szőrtelenítés ára",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 1,
+     "p": 20
+    },
+    {
+     "q": "végleges szőrtelenítés árak",
+     "page": "/blog/lezeres-szortelenites-arak-2026/",
+     "c": 0,
+     "i": 3,
+     "p": 32
+    }
+   ]
+  },
+  "vegleges_money": {
+   "oct": {
+    "n_queries": 3,
+    "impr": 5,
+    "wpos": 61.2
+   },
+   "nov": {
+    "n_queries": 1,
+    "impr": 2,
+    "wpos": 31.5,
+    "rows": [
+     {
+      "q": "végleges szőrtelenítés",
+      "i": 2,
+      "p": 31.5
+     }
+    ]
+   }
+  },
+  "controls": {
+   "budapest_exact_money": {
+    "pre_registered_0818_1030": 61.6,
+    "oct": 64.6,
+    "oct_impr": 10,
+    "nov": 67.6,
+    "nov_impr": 21
+   },
+   "blog_ar_queries": {
+    "pre_registered_0818_1030": 10.2,
+    "oct": 14.4,
+    "oct_impr": 35,
+    "nov": 11.2,
+    "nov_impr": 93
+   }
+  },
+  "anonymized_share_money_nov": "124 oldal-szintu vs 34 lekerdezes-szintu megjelenes = 73% anonim",
+  "inspect": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "lastCrawlTime": "2026-11-30T13:50:45Z",
+   "pageFetchState": "SUCCESSFUL",
+   "googleCanonical": "https://frubeauty.com/lezeres-szortelenites-budapest/",
+   "userCanonical": "https://frubeauty.com/lezeres-szortelenites-budapest/",
+   "sitemap": [
+    "https://frubeauty.com/sitemap-index.xml",
+    "https://frubeauty.com/video-sitemap.xml"
+   ],
+   "referringUrls": [
+    "https://frubeauty.com/blog/"
+   ],
+   "crawledAs": "MOBILE"
+  }
+ },
+ "live_title": {
+  "html": "Végleges dióda lézeres szőrtelenítés Budapest – 11.000 Ft-tól",
+  "serp_site_query": "Végleges dióda lézeres szőrtelenítés Budapest - frubeauty",
+  "google_uses_new_title": true
+ },
+ "serp": {
+  "location_note": "Terkep alap-kozeppont @47.5136,19.133255 = ugyanaz, mint 11-16 es 11-28 (1141 kornyeke), NEM a 10-31-i zugloi pont: a helyi lista a 10-31-gyel nem osszevetheto",
+  "num20_note": "a &num=20 parametert a Google mar nem kezeli; oldalankent 10-12 organikus talalat latszott",
+  "lézeres szőrtelenítés budapest": {
+   "fru_organic": null,
+   "fru_local": null,
+   "fru_vallalkozasok3": null,
+   "organic": [
+    "everdermlaser.hu",
+    "barsony.hu",
+    "aesthetica.hu",
+    "silkybeauty.hu",
+    "skinspirit.hu",
+    "absoluteskin.hu",
+    "lezeresszortelenitesbudapest.hu",
+    "idealmed.hu",
+    "goodlakk.hu",
+    "almabeauty.hu",
+    "beprettystudio.hu",
+    "inspiramedical.hu"
+   ]
+  },
+  "lézeres szőrtelenítés": {
+   "fru_organic": null,
+   "fru_local": 3,
+   "fru_vallalkozasok3": null
+  },
+  "lézeres szőrtelenítés árak": {
+   "fru_organic": null,
+   "fru_local": null,
+   "note": "nincs helyi blokk a SERP-en"
+  },
+  "dióda lézeres szőrtelenítés budapest": {
+   "fru_organic": null,
+   "fru_local": 2,
+   "fru_vallalkozasok3": null
+  },
+  "végleges szőrtelenítés budapest": {
+   "fru_organic": null,
+   "fru_local": null
+  },
+  "intim lézeres szőrtelenítés": {
+   "fru_organic": null,
+   "fru_local": 6,
+   "fru_vallalkozasok3": null
+  },
+  "fru_local_category_shown": "Lézeres szőrtelenítés"
+ },
+ "ga4": {
+  "landing_money_users": {
+   "okt": 13,
+   "nov": 9
+  },
+  "landing_money_by_channel_users": {
+   "okt": {
+    "Direct": 5,
+    "Organic Search": 4,
+    "AI Assistant": 2,
+    "Organic Social": 2
+   },
+   "nov": {
+    "Organic Search": 7,
+    "AI Assistant": 1,
+    "Direct": 1
+   }
+  },
+  "book_click_on_money_page": {
+   "okt": {
+    "users": 4,
+    "events": 5
+   },
+   "nov": {
+    "users": 4,
+    "events": 5
+   }
+  },
+  "book_click_landing_money": {
+   "okt": {
+    "users": 2,
+    "events": 3
+   },
+   "nov": {
+    "users": 0,
+    "events": 0
+   }
+  },
+  "book_click_site": {
+   "okt": {
+    "users": 65,
+    "events": 109
+   },
+   "nov": {
+    "users": 57,
+    "events": 93
+   }
+  }
+ },
+ "reviews": {
+  "total": 85,
+  "rating": 5.0,
+  "search_lezer": 0,
+  "search_lezeres": 0,
+  "search_szortelenites": 0,
+  "gbp_category_shown": "Lézeres szőrtelenítés",
+  "address_shown": "Budapest, Egressy út 16, 1149"
+ }
+}
