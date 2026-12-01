@@ -146,11 +146,18 @@ const config = { ...siteConfig };
 // Budapest", a „végleges szőrtelenítés" 880/hó (a fej után a második legnagyobb),
 // és az oldal a végleges-lekérdezésekre 56–78. helyen áll. A „dióda" és a fej
 // szó szerint benne marad. Utómérés: 2026-12-01, GSC, a „végleges" lekérdezések.
+// 2026-12-01: a „Végleges" teszt NEM sikerült (11-01..11-28: a „végleges"
+// lekérdezések az oldalon 2 megjelenés, 31,5. hely; siker = 30 alatt). Az előre
+// rögzített szabály (FRUBEAUTY-LEZER-ORGANIKUS-MELYELEMZES-2026-11-16.md, 4. pont)
+// szerint egyetlen csere a zuglói halmazra, ahol azonos súlycsoportú a mezőny.
+// Teszthalmaz: zugl|xiv|14. ker|kerület + lézer, alap 0 megjelenés. Siker 28 nap
+// után: legalább 10 megjelenés 15. hely alatt, és a „budapest" halmaz (11-01..28:
+// 67,6. hely) nem romlik 10 helynél többet. A „budapest" a title-ben marad.
 ---
 
 <Layout
-  title="Végleges dióda lézeres szőrtelenítés Budapest – 11.000 Ft-tól"
-  description="Soprano Titanium dióda lézer Budapesten: hónalj 11.000 Ft, teljes intim 16.000 Ft alkalmanként, a sorozatot alkalmanként fizeted. Csak női vendégek."
+  title="Lézeres szőrtelenítés Zugló, Budapest XIV. – dióda lézer 11.000 Ft-tól"
+  description="Soprano Titanium dióda lézer Zuglóban, az Egressy úton. Hónalj vagy bikinivonal 11.000 Ft alkalmanként, a sorozatot alkalmanként fizeted. Csak női vendégek, egyszerre egy vendég."
   additionalSchemas={[faqSchema, serviceSchema, howToSchema, breadcrumbSchema,
     videoObjectSchema('lezeres-szortelenites-munkakozben')]}
 >
