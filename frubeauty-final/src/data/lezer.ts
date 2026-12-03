@@ -475,8 +475,8 @@ export const commitments = [
 // kérdés a női AI-kérdések hiányaiból. MINDEGYIK csak az oldalon vagy a saját
 // blogokban már publikált tényt rendez kérdés-válaszba, új orvosi vagy
 // szalonszabály-állítás nincs bennük.
-// Még aznap a tulajdonos válaszai alapján további hat: menstruáció (teljes
-// intim), gyantázás a sorozat alatt, hónalj-eredmény, teljes test ára, comb
+// Még aznap a tulajdonos válaszai alapján további hat: menstruáció (bikinivonal
+// tamponnal igen, teljes intim nem), gyantázás a sorozat alatt, hónalj-eredmény, teljes test ára, comb
 // belső része, gép-összevetés; az anyajegy-válasz pedig a pontos szabályt kapta.
 // SZÁNDÉKOSAN KIMARADT: a tulajdonos „80–90% feletti” tartós eredménye, mert az
 // oldal végig a „nagy része nem nő vissza” megfogalmazást tartja („Amit nem
@@ -504,8 +504,8 @@ export const faqs = [
     a: `Az intim területen erősebb az érzés, mint a hónaljon vagy a lábon, mert vékonyabb a bőr. A bikinivonal kezelése ${faqZoneS.time}, a teljes intimé ${faqZoneM.time}, és a kezelőfej hűtött fémlapja végig hűti a bőrt. Itt is alacsonyabb energiáról indulok, és ha sok, átváltok a fokozatosan melegítő üzemmódra. Bármikor megállhatunk.`,
   },
   {
-    q: 'Lehet menstruáció alatt teljes intim kezelésre jönni?',
-    a: 'Menstruáció alatt a teljes intimet higiéniai és kényelmi okokból nem kezelem. Ha az időpont erre esik, érdemes áttenni: 24 órával előtte díjmentesen módosítható.',
+    q: 'Lehet menstruáció alatt bikinivonal- vagy intim kezelésre jönni?',
+    a: 'A bikinivonal menstruáció alatt is kezelhető tamponnal, ha neked így kényelmes. A teljes intimet ilyenkor higiéniai és kényelmi okokból nem kezelem; ha az időpont erre esik, érdemes áttenni: 24 órával előtte díjmentesen módosítható.',
   },
   {
     q: 'Működik szőke vagy ősz szőrre?',
