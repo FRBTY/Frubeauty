@@ -4,6 +4,7 @@ excerpt: "Az IPL villanófény, a dióda lézer egy-egy pontos hullámhossz. Le�
 category: "Lézer"
 readingMinutes: 6
 publishedAt: 2026-11-18
+updatedAt: 2026-12-03
 cover: "/img/lezeres-szortelenites-bortipus-fitzpatrick-beallitas-zuglo.webp"
 coverWidth: 1300
 coverHeight: 1145
