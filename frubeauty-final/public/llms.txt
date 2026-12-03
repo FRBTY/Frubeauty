@@ -16,9 +16,10 @@ ezt a szöveget kell használni.
 - E-mail: kfruzsi0197@gmail.com
 - Weboldal: https://frubeauty.com/
 - Koordináták: 47.5058846, 19.1024696
-- Elsődleges kategória: Szépségszalon
-- További kategóriák: Kozmetikus, Szemöldökszalon, Szempillaszalon, Sminkmester
-- Utolsó frissítés: 2026-11-30 (az irányítószám az éles oldalon ellenőrizve
+- Elsődleges kategória: Lézeres szőrtelenítés
+- További kategóriák: Szépségszalon, Kozmetikus, Szemöldökszalon, Szempillaszalon, Sminkmester
+- Utolsó frissítés: 2026-12-03 (a lézeres kezelési idők és karbantartó árak
+  a weboldal árlistájával; az irányítószám az éles oldalon ellenőrizve
   2026-11-29-én; az árak a Notino foglalási felületével 2026-09-29-én)
 - Nyelv: magyar
 - Fizetés: készpénz, bankkártya · pénznem: HUF
@@ -57,16 +58,22 @@ Soprano Titanium dióda lézer, három hullámhosszon egyszerre (755, 808 és 10
 Hat-nyolc alkalom, 4–6 hetente. Az árak a hat alkalmas sorozat alkalmankénti
 díjai, a helyszínen fizetve — a sorozatot nem kell előre kifizetni.
 Kizárólag női vendégek; bikinivonal és teljes intim terület egyaránt.
+Egyszerre egy vendég van a szalonban. A foglalás online, előleg és kártyaadat
+nélkül; 24 órával előtte díjmentesen lemondható.
 
-- XS zóna (felső ajak · áll · szemöldök köze · fülkagyló · kézfej · lábfej · köldökvonal · mellbimbó udvara): 7 000 Ft · 10–15 perc · hat alkalom 42 000 Ft
-- S zóna (hónalj · bikinivonal · tarkó · nyak · arc oldala): 11 000 Ft · 15–20 perc · hat alkalom 66 000 Ft
-- M zóna (teljes intim · alkar · felkar · váll · has · derék · popsi · teljes arc): 16 000 Ft · 25–30 perc · hat alkalom 96 000 Ft
-- L zóna (lábszár · comb · teljes hát · teljes mellkas · teljes kar): 23 000 Ft · 35–45 perc · hat alkalom 138 000 Ft
-- XL zóna (teljes láb: comb és lábszár · teljes hát és váll): 33 000 Ft · 55–70 perc · hat alkalom 198 000 Ft
+A zónáknál a perc a kezelés ideje; a csomagoknál a teljes naptári idő,
+fogadással és bőrtípus-beállítással együtt.
+
+
+- XS zóna (felső ajak · áll · szemöldök köze · fülkagyló · kézfej · lábfej · köldökvonal · mellbimbó udvara): 7 000 Ft · 8–10 perc · hat alkalom 42 000 Ft
+- S zóna (hónalj · bikinivonal · tarkó · nyak · arc oldala): 11 000 Ft · 10–12 perc · hat alkalom 66 000 Ft
+- M zóna (teljes intim · alkar · felkar · váll · has · derék · popsi · teljes arc): 16 000 Ft · 15–18 perc · hat alkalom 96 000 Ft
+- L zóna (lábszár · comb · teljes hát · teljes mellkas · teljes kar): 23 000 Ft · 22–28 perc · hat alkalom 138 000 Ft
+- XL zóna (teljes láb: comb és lábszár · teljes hát és váll): 33 000 Ft · 35–42 perc · hat alkalom 198 000 Ft
 - Gyakori párosok egy időpontban, alkalmanként: felső ajak + áll 12 000 Ft · hónalj + bikinivonal 18 000 Ft · bikinivonal + lábszár 30 000 Ft · teljes láb + hónalj 40 000 Ft
-- Sima Nyár csomag (hónalj + bikinivonal + lábszár): 37 000 Ft · ~95 perc · hat alkalom 222 000 Ft
-- Tetőtől Talpig csomag (hónalj + bikinivonal + teljes láb + alkar + felső ajak): 63 000 Ft · ~2 óra 45 perc · hat alkalom 378 000 Ft
-- Karbantartó alkalom a sorozat után (évi egy-kettő): hónalj 16 000 Ft · teljes láb 48 000 Ft
+- Sima Nyár csomag (hónalj + bikinivonal + lábszár): 37 000 Ft · ~62 perc naptári idő · hat alkalom 222 000 Ft
+- Tetőtől Talpig csomag (hónalj + bikinivonal + teljes láb + alkar + felső ajak): 63 000 Ft · ~1 óra 45 perc naptári idő · hat alkalom 378 000 Ft
+- Karbantartó alkalom a sorozat után (évi egy-kettő), zónánként: XS 10 000 Ft · S 16 000 Ft · M 24 000 Ft · L 34 000 Ft · XL 48 000 Ft (például hónalj 16 000 Ft, teljes láb 48 000 Ft)
 
 ### [Szempilla és szemöldök](https://frubeauty.com/szempilla-lifting-zuglo/)
 - Szempilla lifting + festés: 12 000 Ft · ~75 perc · 6–8 hétig tartós
@@ -128,10 +135,14 @@ Kizárólag női vendégek; bikinivonal és teljes intim terület egyaránt.
 ## Rövid válaszok
 - Mennyibe kerül a szempilla lifting? Festéssel együtt 12 000 Ft, kb. 75 perc, 6–8 hétig tart. Koreai technika, ragasztó nélkül.
 - Mennyibe kerül a szemöldök laminálás? Formázással és festéssel 11 000 Ft, kb. 60 perc, átlagosan 6 hétig tart. Festés nélkül 9 000 Ft; szempilla liftinggel együtt (Teljes Tekintet) 18 000 Ft.
-- Mennyibe kerül a lézeres szőrtelenítés? A hónalj alkalmanként 11 000 Ft, a teljes intim 16 000 Ft; 6–8 alkalom kell, 4–6 hetente. A sorozatot alkalmanként, a helyszínen kell fizetni, előre nem.
+- Mennyibe kerül a lézeres szőrtelenítés? A hónalj alkalmanként 11 000 Ft, a teljes intim 16 000 Ft, a hónalj és a bikinivonal egy időpontban 18 000 Ft; 6–8 alkalom kell, 4–6 hetente. A sorozatot alkalmanként, a helyszínen kell fizetni, előre nem.
 - Mennyibe kerül a menyasszonyi smink? 30 000 Ft; próbasminkkel csomagban 40 000 Ft; az örömanya sminkjével együtt 51 000 Ft.
 - Mennyibe kerül az alkalmi smink? 15 000 Ft; fotózáshoz 17 000 Ft.
 - Mennyibe kerül az arckezelés? A Janssen arckezelések bőranalízissel indulnak, 16 000 Ft-tól.
+- Mennyibe kerül a teljes test lézeres szőrtelenítése? Teljes testre fix ár nincs; a legteljesebb csomag az öt zónás Tetőtől Talpig (hónalj, bikinivonal, teljes láb, alkar, felső ajak) 63 000 Ft alkalmanként, hat alkalom 378 000 Ft; más kombináció a lézeroldal kalkulátorában számolható.
+- Hová tartozik a comb belső része? A comb zónához (L, 23 000 Ft alkalmanként). A bikinivonal (S, 11 000 Ft) csak a fürdőruhából kilógó keskeny sáv a combtő szélén.
+- Lehet menstruáció alatt teljes intim kezelésre jönni? Nem, higiéniai és kényelmi okokból; az időpont 24 órával előtte díjmentesen áttehető.
+- Szabad gyantázni a lézeres sorozat alatt? Nem: az első alkalom előtt négy héttel és a sorozat végéig csak borotválás, mert a lézer a szálon át éri el a hagymát.
 - Kell-e előleg vagy kártyaadat a foglaláshoz? Nem; a kezelés a helyszínen fizetendő, 24 órával előtte díjmentesen lemondható.
 
 ## Blog / tartalomoldalak

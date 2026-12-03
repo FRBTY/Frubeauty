@@ -51,13 +51,15 @@ A szalonok a géptípust sokféle néven hirdetik. Ezek közül három valódi h
 - **Dióda lézer: 808 nm körül.** Az általános munkahullámhossz, a legtöbb bőrtípuson és szálon jól használható.
 - **Nd:YAG lézer: 1064 nm.** A legmélyebbre hatol, sötétebb bőrön ez a biztonságos választás. Vékony szálon gyengébb.
 
+A gépnévvel hirdetett dióda lézerek is ezekből a hullámhosszokból dolgoznak. Az **Elysion Pro** például szintén professzionális dióda lézer, az amerikai FDA-nyilvántartása szerint 755 és 810 nm-en, hullámhosszonként külön kezelőfejjel. A **Soprano Titanium** a 755, 808 és 1064 nm-t egyetlen kezelőfejben, egyszerre adja le. A kérdés tehát nem az, melyik a „legjobb gép”, hanem hogy a te száladhoz és bőrödhöz melyik hullámhossz illik, és azt a gép le tudja-e adni.
+
 Az **SHR** nem hullámhossz, hanem üzemmód: sok kisebb impulzus, amely fokozatosan melegíti fel a hagymát. A név mögött többféle gép állhat. A Soprano gépeken a lézer kíméletes üzemmódját jelenti, máshol IPL-gépek reklámneve is. Az árlistából nem derül ki, melyikről van szó. A szalon meg tudja mondani, hogy lézer vagy villanófény dolgozik-e a gépben.
 
 ## Miért három hullámhossz egy kezelőfejben?
 
 A Soprano Titanium a 755, a 808 és az 1064 nm-t egyszerre adja le. Nem kell előre eldönteni, melyik illik a szálad színéhez és a bőrödhöz: a vékony szálra a 755 dolgozik, az általános munkát a 808 végzi, a sötétebb bőrön és a mélyebb hagymán az 1064. A hármat a bőrtípusod szerint állítom be a Fitzpatrick-skálán, és ezt fel is írom, hogy a hatodik alkalommal ugyanaz menjen.
 
-A gépnek két üzemmódja van. Az SHR sok gyenge impulzussal, fokozatosan melegít, ez a kíméletesebb. A HR egyetlen erős impulzussal dolgozik, vastag szálra hatékonyabb. A területhez és a bőrödhöz választom ki, melyik menjen. A kezelőfejben hűtött fémlap van, amely az impulzus alatt végig hűti a bőrt.
+A gépnek két üzemmódja van. Az SHR sok gyenge impulzussal, fokozatosan melegít, ez a kíméletesebb. A HR egyetlen erős impulzussal dolgozik, vastag szálra hatékonyabb. A területhez és a bőrödhöz választom ki, melyik menjen. A kezelőfej ICE Plus kontakt hűtéssel az impulzus alatt végig hűti a bőrt.
 
 ## Melyik működik nálad?
 

@@ -70,8 +70,8 @@
  * itt a térképcsomagban dől el, nem az URL-ben.
  *
  * ÁRAZÁS ÉS TARTALOM FORRÁSA: `src/data/lezer.ts` — EGY forrás. Áremeléskor ott
- * kell javítani, itt nincs beégetett ár azon a néhány helyen kívül, ahol a
- * szöveg maga hivatkozik rá (bikinivonal-blokk, karbantartó árak).
+ * kell javítani. 2026-12-03 óta a bikinivonal-blokk táblázata és a karbantartó
+ * árak is a `zones` tömbből jönnek, ezen az oldalon nincs beégetett lézerár.
  *
  * MÁRKANÉV: a gép megnevezését (Soprano Titanium) a tulajdonos kifejezett
  * jóváhagyásával írjuk ki (2026-09-12) — a kijelzőről készült saját fotó ott van
@@ -135,6 +135,16 @@ import {
 } from '../data/lezer';
 
 const config = { ...siteConfig };
+// A bikinivonal-táblázat és a karbantartó sor ezekből olvas (2026-12-03). Ha egy
+// zóna eltűnne, a build itt álljon meg, ne a HTML-be kerüljön „undefined".
+const zoneByTag = (tag: string) => {
+  const z = zones.find((x) => x.tag === tag);
+  if (!z) throw new Error(`lezer.ts: hiányzik a(z) ${tag} zóna`);
+  return z;
+};
+const zoneS = zoneByTag('S');
+const zoneM = zoneByTag('M');
+const zoneXL = zoneByTag('XL');
 // CÍM ÉS LEÍRÁS (2026-09-29): a „Dióda" előtag a „dióda lézeres szőrtelenítés"
 // (480 keresés/hó, Budapest) kifejezést is lefedi úgy, hogy a fej-kulcsszó
 // („lézeres szőrtelenítés budapest", 320/hó) SZÓ SZERINT benne marad — a 09-20-i
@@ -336,7 +346,11 @@ const config = { ...siteConfig };
         </table>
       </div>
 
-      <p class="mt-6 text-[13px] text-creamMute leading-relaxed max-w-[62ch]">Az árak a sorozatra szólnak — egyetlen alkalomtól még nem látszik eredmény. <span class="text-creamSoft">A sorozat után</span> a karbantartó alkalmak egyesével jönnek, évi egy-kettő: hónalj 16 000 Ft, teljes láb 48 000 Ft.</p>
+      {/* 2026-12-03 (GEO-audit): a karbantartó ár mind az öt zónára kiírva, a
+           `zones[].single` mezőből. A belépő táblázaton KÍVÜL marad, halk sorban,
+           mert a 09-12-i döntés szerint az egyalkalmas ár nem belépő ajánlat
+           (lásd `lezer.ts`, „Zóna-árlista"). Ne tedd oszlopnak a táblázatba. */}
+      <p class="mt-6 text-[13px] text-creamMute leading-relaxed max-w-[62ch]">Az árak a sorozatra szólnak — egyetlen alkalomtól még nem látszik eredmény. <span class="text-creamSoft">A sorozat után</span> a karbantartó alkalmak egyesével jönnek, évi egy-kettő. Egy karbantartó alkalom zónánként: {zones.map((z) => `${z.tag} ${z.single}`).join(', ')}. A hónalj így {zoneS.single}, a teljes láb {zoneXL.single}.</p>
 
       {/* ── Csomagok ─────────────────────────────────────────────────────────
            A középső kártya a profitmotor: három zóna EGY időpontban. A kedvezmény
@@ -504,7 +518,43 @@ const config = { ...siteConfig };
           <Reveal client:visible as="div">
             <article class="bg-ink border border-whisper rounded-3xl p-6 sm:p-7">
               <h3 class="font-display text-lg sm:text-xl font-medium text-cream leading-snug">Mit jelent, és mennyibe kerül</h3>
-              <p class="mt-3 text-sm sm:text-[15px] text-creamSoft leading-[1.7]">Bikinivonal, S zóna: <span class="text-gold">11 000 Ft</span> alkalmanként, hat alkalom összesen <span class="text-cream">66 000 Ft</span>, körülbelül 12 perc. Teljes intim, M zóna: <span class="text-gold">16 000 Ft</span> alkalmanként, hat alkalom <span class="text-cream">96 000 Ft</span>, körülbelül 18 perc.</p>
+              {/* 2026-12-03 (GEO-audit): a korábbi bekezdés helyett két oszlopos
+                   összevetés, mert az AI-keresők a táblázatot sorra-oszlopra
+                   kiolvassák. Transzponált (terület = oszlop), hogy 390 px-en se
+                   kelljen vízszintesen görgetni: a 289. sori megjegyzés szerint az
+                   ár-táblázat épp emiatt kapott külön mobil kártyát. */}
+              <table class="mt-4 w-full border-collapse text-left text-sm sm:text-[15px]">
+                <caption class="sr-only">Bikinivonal és teljes intim lézeres szőrtelenítés: zóna, ár és kezelési idő</caption>
+                <thead>
+                  <tr class="border-b border-whisperStrong">
+                    <th scope="col" class="py-2.5 pr-3 font-normal"><span class="sr-only">Jellemző</span></th>
+                    <th scope="col" class="py-2.5 pr-3 text-[11px] uppercase tracking-caps text-creamMute font-normal">Bikinivonal</th>
+                    <th scope="col" class="py-2.5 text-[11px] uppercase tracking-caps text-creamMute font-normal">Teljes intim</th>
+                  </tr>
+                </thead>
+                <tbody class="text-creamSoft">
+                  <tr class="border-b border-whisper">
+                    <th scope="row" class="py-2.5 pr-3 font-normal text-creamMute">Zóna</th>
+                    <td class="py-2.5 pr-3">{zoneS.tag}</td>
+                    <td class="py-2.5">{zoneM.tag}</td>
+                  </tr>
+                  <tr class="border-b border-whisper">
+                    <th scope="row" class="py-2.5 pr-3 font-normal text-creamMute">Alkalmanként</th>
+                    <td class="py-2.5 pr-3 text-gold whitespace-nowrap">{zoneS.serial}</td>
+                    <td class="py-2.5 text-gold whitespace-nowrap">{zoneM.serial}</td>
+                  </tr>
+                  <tr class="border-b border-whisper">
+                    <th scope="row" class="py-2.5 pr-3 font-normal text-creamMute">Hat alkalom</th>
+                    <td class="py-2.5 pr-3 text-cream whitespace-nowrap">{zoneS.seriesTotal}</td>
+                    <td class="py-2.5 text-cream whitespace-nowrap">{zoneM.seriesTotal}</td>
+                  </tr>
+                  <tr>
+                    <th scope="row" class="py-2.5 pr-3 font-normal text-creamMute">Kezelési idő</th>
+                    <td class="py-2.5 pr-3 whitespace-nowrap">{zoneS.time}</td>
+                    <td class="py-2.5 whitespace-nowrap">{zoneM.time}</td>
+                  </tr>
+                </tbody>
+              </table>
             </article>
           </Reveal>
           <Reveal client:visible as="div" delay={0.05}>

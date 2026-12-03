@@ -361,7 +361,7 @@ export const areaCatalog: Area[] = [
   // Láb
   { id: 'labfej', label: 'Lábfej', zone: 'XS', group: 'Láb' },
   { id: 'labszar', label: 'Lábszár', zone: 'L', group: 'Láb', hint: 'térdtől lefelé' },
-  { id: 'comb', label: 'Comb', zone: 'L', group: 'Láb', hint: 'térdtől felfelé' },
+  { id: 'comb', label: 'Comb', zone: 'L', group: 'Láb', hint: 'térdtől felfelé, a comb belső részével' },
   { id: 'teljes-lab', label: 'Teljes láb', zone: 'XL', group: 'Láb', covers: ['comb', 'labszar'] },
 ];
 
@@ -470,10 +470,42 @@ export const commitments = [
 // ── GYIK ──────────────────────────────────────────────────────────────────────
 // A sorrend a FENYEGETETTSÉG szerinti, nem a logika szerinti: előbb a fájdalom
 // és a biztonság, csak utána a pénz.
+//
+// 2026-12-03 (GEO-audit, FRUBEAUTY-GEO-50-GAP-AUDIT-2026-12-03.md): négy új
+// kérdés a női AI-kérdések hiányaiból. MINDEGYIK csak az oldalon vagy a saját
+// blogokban már publikált tényt rendez kérdés-válaszba, új orvosi vagy
+// szalonszabály-állítás nincs bennük.
+// Még aznap a tulajdonos válaszai alapján további hat: menstruáció (teljes
+// intim), gyantázás a sorozat alatt, hónalj-eredmény, teljes test ára, comb
+// belső része, gép-összevetés; az anyajegy-válasz pedig a pontos szabályt kapta.
+// SZÁNDÉKOSAN KIMARADT: a tulajdonos „80–90% feletti” tartós eredménye, mert az
+// oldal végig a „nagy része nem nő vissza” megfogalmazást tartja („Amit nem
+// ígérhetek”), és számszerű hatásígéretet forrás nélkül nem teszünk ki. Az
+// Elysion-tények forrása: FDA 510(k) K193367 (trade name „elysion-pro”, 755 és
+// 810 nm, hullámhosszonként külön applikátor). Más gépállítást forrás nélkül ne.
+// A gyantázási szünet NÉGY hét, mert az előszűrés (`lezer-szures.ts`) és a két
+// blog is ennyit mond; a tulajdonos „3–4 hét”-je ezzel nem ellentétes.
+const faqZoneS = zones.find((z) => z.tag === 'S')!;
+const faqZoneM = zones.find((z) => z.tag === 'M')!;
+const faqZoneL = zones.find((z) => z.tag === 'L')!;
+const faqTetotol = packages.find((p) => p.title.startsWith('Tetőtől'))!;
+/** „Hónalj + bikinivonal + alkar” → „hónalj, bikinivonal és alkar” (folyószövegbe). */
+const felsorol = (plusz: string) => {
+  const t = plusz.toLowerCase().split(' + ');
+  return t.length < 2 ? t.join('') : `${t.slice(0, -1).join(', ')} és ${t[t.length - 1]}`;
+};
 export const faqs = [
   {
     q: 'Fáj a lézeres szőrtelenítés?',
     a: 'Nem úgy, mint a gyanta. A legtöbb vendég meleg gumipöccintésnek írja le. A kezelőfejben hűtött fémlap van, ami folyamatosan hűti a bőrt, miközben az impulzus megy — ez viszi el az érzés nagy részét. A vékonyabb bőrű helyeken, például a felső ajkon és az intim területen erősebb az érzés; a hónaljon és a lábon a legtöbben simán végigbeszélgetik. Ha az első néhány impulzus után azt mondod, hogy ez sok, lejjebb veszem az energiát vagy átváltok a fokozatosan melegítő üzemmódra. Nem kell kibírnod semmit.',
+  },
+  {
+    q: 'Mennyire fáj a bikinivonal és a teljes intim kezelése?',
+    a: `Az intim területen erősebb az érzés, mint a hónaljon vagy a lábon, mert vékonyabb a bőr. A bikinivonal kezelése ${faqZoneS.time}, a teljes intimé ${faqZoneM.time}, és a kezelőfej hűtött fémlapja végig hűti a bőrt. Itt is alacsonyabb energiáról indulok, és ha sok, átváltok a fokozatosan melegítő üzemmódra. Bármikor megállhatunk.`,
+  },
+  {
+    q: 'Lehet menstruáció alatt teljes intim kezelésre jönni?',
+    a: 'Menstruáció alatt a teljes intimet higiéniai és kényelmi okokból nem kezelem. Ha az időpont erre esik, érdemes áttenni: 24 órával előtte díjmentesen módosítható.',
   },
   {
     q: 'Működik szőke vagy ősz szőrre?',
@@ -484,8 +516,24 @@ export const faqs = [
     a: 'A kockázat a rossz beállításban van, nem a lézerben. Három dolog tartja kézben. Az első a foglalás előtti előszűrés: még mielőtt időpontod lenne, kiderül, ha valami kizárja vagy halasztja a kezelést. A második a bőrtípusod beállítása a Fitzpatrick-skálán, alacsonyabb energiáról indulva, hűtött kezelőfejjel. A harmadik pedig az, amihez nem nyúlok: az anyajegyeket letakarom, tetovált bőrfelületre nem dolgozom, frissen barnult bőrön nem kezdek, és ha bármi szokatlant látok a bőrödön, azt a területet aznap kihagyjuk. Ha fényérzékenyítő gyógyszert szedsz — izotretinoin, antibiotikum, orbáncfű —, azt az előszűrés is kérdezi, és megmondja, mennyit kell várni.',
   },
   {
+    q: 'Kezelhető a terület, ha anyajegy vagy tetoválás van rajta?',
+    a: 'Igen, a terület kezelhető, csak maga az anyajegy és a tetovált bőr marad ki. Minden pigmentált anyajegyet a kezelés előtt fehér, pigmentmentes ceruzával vagy tapasszal letakarok és kikerülök, mert a sok festék elnyelné a lézer energiáját. Tetovált bőrfelületre nem dolgozom. A nagy, kiemelkedő, szabálytalan vagy mostanában változott anyajegy közvetlen környékét nem kezeljük: ilyenkor előbb bőrgyógyászati vizsgálat javasolt.',
+  },
+  {
     q: 'Hány alkalom kell, és miért nem elég egy?',
     a: 'Hat-nyolc alkalom, 4–6 hetente. Azért ennyi, mert a szőrszál háromféle állapotban lehet, és a lézer csak a növekedési fázisban lévőt éri el — ez egy adott pillanatban a szálak nagyjából ötöde. A többi épp pihen, azokat ilyenkor nem éri el. Négy-hat hét múlva egy újabb adag lép növekedési fázisba, ezért pont ennyi idő múlva van értelme visszajönni. Ezért szólnak az árak is a sorozatra: egyetlen alkalomtól még nem látszik eredmény.',
+  },
+  {
+    q: 'Hány alkalom után látszik az eredmény a hónaljon?',
+    a: 'A tartós eredményhez a hónaljon is a teljes, 6–8 alkalmas sorozat kell, de a vastag, sötét szál miatt itt korán látszanak a jelek. Az első kezelés után 10–14 nappal a kezelt szálak, nagyjából minden ötödik, kihullanak; ez még nem a végeredmény, mert a többi szál akkor pihen. Két-három alkalom után a szőrzet láthatóan ritkább és puhább, és kevesebb a borotválás utáni irritáció.',
+  },
+  {
+    q: 'IPL vagy dióda lézer a bikinivonalra?',
+    a: 'Világos bőrön és vastag, sötét szálon, ami a bikinivonalra jellemző, mindkettő működik. A különbség közepesen sötét bőrön jön ki: ott az IPL-lel óvatosabban kell dolgozni, a dióda lézer 1064 nm-es hullámhossza viszont mélyebbre hatol, és kevésbé melegíti a bőr felszíni festékét. A pontos hullámhossz miatt a beállítás alkalomról alkalomra megismételhető. Az IPL nem lézer, hanem széles spektrumú villanófény, szórtabban adja le az energiát, ezért jellemzően több alkalom kell vele.',
+  },
+  {
+    q: 'Melyik a jobb: Soprano Titanium, Elysion vagy alexandrit lézer?',
+    a: 'Egyetlen legjobb gép nincs: az számít, melyik hullámhossz illik a szálhoz és a bőrhöz. A Soprano Titanium egyetlen kezelőfejjel, egyszerre adja le a 755, 808 és 1064 nm-t, így eltérő mélységű és vastagságú szálon is egy menetben dolgozik, SHR és HR módban, ICE Plus kontakt hűtéssel. Az Elysion Pro szintén professzionális dióda lézer, az amerikai FDA-nyilvántartás szerint 755 és 810 nm-en, hullámhosszonként külön kezelőfejjel. Az alexandrit lézer 755 nm-en dolgozik: világos bőrön, sötét szálon nagyon hatékony, barnult vagy sötétebb bőrön viszont nagyobb a kockázata.',
   },
   {
     q: 'Miért kell kitöltenem valamit, mielőtt foglalhatok?',
@@ -500,16 +548,32 @@ export const faqs = [
     a: 'Hónalj vagy bikinivonal: 11 000 Ft alkalmanként, hat alkalom összesen 66 000 Ft. Teljes láb: 33 000 Ft alkalmanként, hat alkalom 198 000 Ft. A három zónás Sima Nyár csomag (hónalj, bikinivonal, lábszár) alkalmanként 37 000 Ft, hat alkalom 222 000 Ft — a három zónát külön-külön véve 270 000 Ft lenne. Az árak a sorozatra szólnak, mert egyetlen alkalomtól még nem látszik eredmény; a sorozat után a karbantartó alkalmak egyesével jönnek, hónaljra 16 000 Ft. A sorozatot nem kell előre kifizetned: minden alkalommal csak az aznapit fizeted.',
   },
   {
+    q: 'Mennyibe kerül a teljes test lézeres szőrtelenítése?',
+    a: `Teljes testre fix ár nincs; a legteljesebb csomag az öt zónás Tetőtől Talpig: ${felsorol(faqTetotol.contains)} egy időpontban, ${faqTetotol.perVisit} alkalmanként, hat alkalom összesen ${faqTetotol.total}. Más összeállítás árát az árlista alatti „Állítsd össze a sajátodat” rész számolja ki: bármelyik terület bármelyikkel kombinálható, és több terület egy időpontban olcsóbb, mint külön-külön.`,
+  },
+  {
+    q: 'Kezelhető a popsi és a comb belső része?',
+    a: `Igen. A popsi ${faqZoneM.tag} zóna, ${faqZoneM.serial} alkalmanként, hat alkalom ${faqZoneM.seriesTotal}. A comb belső része a comb zónához tartozik: ${faqZoneL.tag} zóna, ${faqZoneL.serial} alkalmanként, hat alkalom ${faqZoneL.seriesTotal}. A bikinivonal csak a fürdőruhából kilógó keskeny sáv a combtő szélén; ami a combtőtől lefelé térdig tart, az már a comb.`,
+  },
+  {
     q: 'Előre ki kell fizetnem a sorozatot?',
     a: 'Nem. Alkalmanként fizetsz, a sorozat árán, a helyszínen, a kezelés után. Ha az első kezelés után azt mondod, hogy ez nem neked való, ott abbahagyjuk, és nem tartozol tovább semmivel. A foglaláshoz sem kell kártyaadat, és 24 órával az időpont előtt díjmentesen lemondható.',
   },
   {
     q: 'Mit kell csinálnom a kezelés előtt?',
-    a: 'Egyetlen dolgot: a kezelés előtti nap vagy aznap reggel borotváld le a területet. A szálnak a bőr alatt kell lennie, a felszínen nem — ha borotválatlanul érkezel, vagy elmegy vele az időnk, vagy át kell tennünk az időpontot. Amit ne csinálj: ne gyantázz, ne epilálj és ne csipeszezz négy héttel a kezelés előtt (a szálnak a hagymában kell maradnia), ne napozz és ne szoláriumozz két hétig, és a kezelés napján ne legyen dezodor vagy testápoló a területen.',
+    a: 'Egyetlen dolgot: a kezelés előtti nap vagy aznap reggel borotváld le a területet. A szálnak a bőr alatt kell lennie, a felszínen nem — ha borotválatlanul érkezel, vagy elmegy vele az időnk, vagy át kell tennünk az időpontot. Amit ne csinálj: ne gyantázz, ne epilálj és ne csipeszezz négy héttel az első kezelés előtt (a szálnak a hagymában kell maradnia), ne napozz és ne szoláriumozz két hétig, és a kezelés napján ne legyen dezodor vagy testápoló a területen.',
+  },
+  {
+    q: 'Szabad gyantázni vagy epilálni két kezelés között?',
+    a: 'Nem. Az első alkalom előtt négy héttel és a teljes, 6–8 alkalmas sorozat végéig csak a borotva maradhat. A lézerfény a szálban lévő festéken át vezeti a hőt a hagymáig; a gyanta, az epilátor és a csipesz gyökerestől kiszedi ezt a szálat, így a következő alkalom hatástalan lenne.',
   },
   {
     q: 'Végleges szőrtelenítés ez, vagy visszanő?',
     a: 'A szakma tartós szőrcsökkentésnek hívja — ez a pontosabb szó rá. Amit reálisan várhatsz: a szálak nagy része nem nő vissza, ami visszanő, az vékonyabb, világosabb és ritkább, és a legtöbb vendégnél évi egy-két karbantartó alkalom tartja szinten. Amit nem ígérhetek: hogy soha többé egyetlen szál sem nő ki. Ha a szőrnövekedésed mögött hormonális ok áll, például PCOS, akkor az arcon és az állon számolj rendszeres karbantartással — ott a lézer nem lezárja a kérdést, hanem kezelhetővé teszi.',
+  },
+  {
+    q: 'Erősebb lesz tőle a szőr, például az alkaron?',
+    a: 'A vastag, sötét szálon nem: az alkaron és a karon ezt a szálat kezeljük, és a sorozat végére nagy része nem nő vissza. Ritkán előfordul, hogy a kezelt terület szélén a vékony, világos pihe megerősödik. Ezt paradox szőrnövekedésnek hívják, főleg az arc oldalán és a nyakon jelentkezik, és hormonális háttér mellett gyakoribb. Ezért pihére nem javaslom a lézert.',
   },
   {
     q: 'Miért drágább, mint a gyanta?',
@@ -594,7 +658,7 @@ export const serviceSchema = {
   alternateName: ['Tartós szőrtelenítés', 'Végleges szőrtelenítés'],
   serviceType: 'Lézeres szőrtelenítés',
   description:
-    'Soprano Titanium dióda lézeres szőrtelenítés három hullámhosszon (755, 808 és 1064 nm) Budapesten, a XIV. kerületben. Hat-nyolc alkalmas sorozat 4–6 hetente, bőrtípus-beállítással a Fitzpatrick-skálán és foglalás előtti egészségügyi előszűréssel. A sorozatot nem kell előre kifizetni.',
+    'Soprano Titanium dióda lézeres szőrtelenítés három hullámhosszon (755, 808 és 1064 nm) Budapesten, a XIV. kerületben. Hat-nyolc alkalmas sorozat 4–6 hetente, bőrtípus-beállítással a Fitzpatrick-skálán és foglalás előtti egészségügyi előszűréssel. A sorozatot nem kell előre kifizetni. Egyszemélyes szalon: egyszerre egy vendég van bent, és kizárólag női vendégeket fogad.',
   url: 'https://frubeauty.com/lezeres-szortelenites-budapest/',
   provider: { '@type': 'BeautySalon', '@id': 'https://frubeauty.com/#business' },
   areaServed: [
@@ -618,6 +682,27 @@ export const serviceSchema = {
       '@type': 'Offer',
       name: `${p.title} ${p.titleAccent} csomag, alkalmanként: ${p.contains}`,
       price: p.perVisit.replace(/\D/g, ''),
+      priceCurrency: 'HUF',
+      availability: 'https://schema.org/InStock',
+      priceValidUntil: PRICE_VALID_UNTIL,
+    })),
+    /* 2026-12-03 (GEO-audit, FRUBEAUTY-GEO-50-GAP-AUDIT-2026-12-03.md): a négy
+       páros és a karbantartó árak is bekerültek. Mindkettő látható az oldalon,
+       a schemából eddig hiányzott. A karbantartó ár a `single` mező, és a
+       09-12-i döntés szerint NEM belépő ajánlat: a név ezért mondja ki, hogy a
+       sorozat utáni alkalomról van szó. */
+    ...pairs.map((p) => ({
+      '@type': 'Offer',
+      name: `${p.name} egy időpontban, sorozatban alkalmanként`,
+      price: p.per.replace(/\D/g, ''),
+      priceCurrency: 'HUF',
+      availability: 'https://schema.org/InStock',
+      priceValidUntil: PRICE_VALID_UNTIL,
+    })),
+    ...zones.map((z) => ({
+      '@type': 'Offer',
+      name: `${z.tag} zóna, karbantartó alkalom a hat alkalmas sorozat után: ${z.areas.split(' · ').join(', ')}`,
+      price: String(z.singleNum),
       priceCurrency: 'HUF',
       availability: 'https://schema.org/InStock',
       priceValidUntil: PRICE_VALID_UNTIL,
