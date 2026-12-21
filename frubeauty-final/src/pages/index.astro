@@ -140,7 +140,7 @@ const homepageFaqSchema = {
 
 <Layout
   title="Kozmetikus Zugló · Szempilla & Szemöldök ★5,0 | FRUBEAUTY"
-  description="★5,0 · 80+ értékelés · Szemöldök laminálás, formázás és festés, szempilla lifting és Janssen arckezelés Zuglóban (Budapest, XIV.). 11.000 Ft-tól → Foglalj online!"
+  description="Kozmetikus Zuglóban ★5,0 · 80+ értékelés. Janssen arckezelés, szempilla lifting, szemöldök laminálás, lézeres szőrtelenítés – egyszerre egy vendég. Foglalj online!"
   additionalSchemas={[homepageFaqSchema]}
   preloadImage="/media/hero-poster.avif"
 >
@@ -211,15 +211,27 @@ const homepageFaqSchema = {
             "kozmetikus"-ra keresve érkezett (85 megj./poz. 2,9, GSC), egy versre landolt.
             Az aspirációs ígéret megmarad, csak elé kerül az entitás + geo.
             SZÁNDÉKOSAN nincs benne szolgáltatás-fej-kulcsszó (szemöldök laminálás /
-            szempilla lifting) — az a kezdőlap money-page-kannibalizációját erősítené. */}
+            szempilla lifting) — az a kezdőlap money-page-kannibalizációját erősítené.
+
+            2026-12-21, OpenSEO kulcsszó-audit: a „kozmetikus zugló” 156 megjelenést hoz
+            a 12,2. helyen (GSC 09-18 – 12-18), ezért a H1 második sora megnevezi a három
+            kezeléscsaládot. KATEGÓRIASZAVAK (arckezelés, szempilla, szemöldök), nem a
+            money page-ek fej-kulcsszavai — a fenti szabály változatlan.
+            A második sor a H1 RÉSZE, csak kisebb fokozaton: egy méretben szedve mobilon
+            két-három sorral lejjebb tolná a foglalás gombot. A sr-only gondolatjel a
+            felolvasónak és a keresőnek választja el a két sort („Kozmetikus Zuglóban –
+            arckezelés, szempilla és szemöldök.”, 57 karakter; a seo-smoke 70-nél vág —
+            az audit vázlatában szereplő „személyre szabott” ezért maradt ki).
+            A font-variation-settings: normal a kis fokozathoz kell: a h1 a 144-es
+            optikai méretet örökítené, ami 17 px-en hajszálvékony (lásd Layout.astro). */}
         <h1
           class="hero-rise hero-d1 font-display font-light text-cream leading-[1.12] tracking-tightest-"
           style="font-size: clamp(2rem, 5.5vw, 4.5rem);"
         >
-          Kozmetikus <em class="display">Zuglóban</em>.
+          Kozmetikus <em class="display">Zuglóban</em><span class="sr-only"> – </span><span class="block mt-2 sm:mt-3 font-normal text-creamSoft leading-snug tracking-normal" style="font-size: clamp(1.0625rem, 2.3vw, 1.875rem); font-variation-settings: normal;">arckezelés, szempilla és szemöldök.</span>
         </h1>
         <p class="hero-rise hero-d2 mt-6 sm:mt-8 text-base sm:text-lg text-creamSoft max-w-[58ch] mx-auto leading-[1.65] sm:leading-[1.7]">
-          Szemöldök laminálás 11 000 Ft, szempilla lifting 12 000 Ft, arckezelés 16 000 Ft-tól, lézeres szőrtelenítés 7 000 Ft-tól. A XIV. kerületi Egressy úton, egyszerre egy vendéggel.
+          Szemöldök laminálás 11 000 Ft, szempilla lifting 12 000 Ft, arckezelés 16 000 Ft-tól, lézeres szőrtelenítés 7 000 Ft-tól. Zuglóban, a XIV. kerületi Egressy úton egyszerre egy vendéget fogadok — időpontot online foglalhatsz.
         </p>
         {/* 2026-11-01, MiroFish + súrlódás-leltár: az új látogató első kérdése az ár,
             ezért az alcím árakat mond a szolgáltatás-felsorolás helyett. */}

@@ -1,21 +1,23 @@
 ---
-title: "Koreai szempilla lifting — miben más, mint a hagyományos?"
-excerpt: "Mitől koreai egy szempilla lifting? Kíméletesebb hatóanyagok, pontosabb ívkialakítás és kisebb szálterhelés — vagyis természetesebb és tartósabb eredmény. Elmagyarázom, miért ezzel dolgozom Zuglóban."
+title: "Koreai szempilla lifting Budapesten – miben más, és kinek való?"
+excerpt: "Mitől koreai egy szempilla lifting? Kíméletesebb hatóanyagok, pontosabb ív és kisebb szálterhelés — természetesebb, tartósabb eredmény. Elmondom, kinek való, és miért ezzel dolgozom Zuglóban."
 category: "Szempilla"
 readingMinutes: 7
 publishedAt: 2026-04-28
-updatedAt: 2026-09-29
+updatedAt: 2026-12-21
 cover: "/img/szempillalifting-budapest-egressy-ut-munka-szempilla-oldal-2-kep.webp"
 coverWidth: 1200
 coverHeight: 1800
 coverAlt: "Koreai technikájú szempilla lifting natúr íve — FRUBEAUTY Zugló"
-metaTitle: "Koreai szempilla lifting Budapest — miben más? 12 000 Ft"
+metaTitle: "Koreai szempilla lifting Budapest – miben más, kinek való?"
 metaDescription: "Kíméletesebb hatóanyag, pontosabb ív, ragasztó nélkül — 6–8 hétig tartó eredmény. Zuglóban, az Egressy úton, festéssel együtt 12 000 Ft. Foglalj online!"
 ---
 
 A koreai szempilla lifting célja ugyanaz, mint a hagyományosé — a saját pillák megemelése —, de **kíméletesebb hatóanyagokkal és pontosabb ívkialakítással** dolgozik. Kevésbé terheli a szálakat, természetesebb hatást ad, és mivel a pillák nem sérülnek, az eredmény jellemzően a teljes 6–8 hetes ciklust kitartja.
 
 Sokan koreai liftingnek, lash liftnek vagy szempilla laminálásnak hívják — mindhárom ugyanazt a kezelést jelenti.
+
+**Időpontot foglalnál?** A kezelés menetét, az árakat és a szabad időpontokat a [szempilla lifting Zuglóban](/szempilla-lifting-zuglo/) oldalon találod.
 
 ## Miben más a koreai rendszer?
 
@@ -32,7 +34,7 @@ Sokan koreai liftingnek, lash liftnek vagy szempilla laminálásnak hívják —
 | Szálterhelés | alacsonyabb | magasabb |
 | Kinek éri meg | vékony, igénybevett pilláknak is | erős, vastag szálú pilláknak |
 
-## Kinek ajánlom?
+## Kinek való a koreai szempilla lifting?
 
 Szinte mindenkinek, aki **természetes, mégis látható** eredményt szeretne — és különösen annak, akinek a pillái vékonyak, vagy már megsínylettek egy korábbi, erősebb kezelést. A koreai technika a FRUBEAUTY [szempilla lifting](/szempilla-lifting-zuglo/) szolgáltatásának alapja: festéssel együtt **12 000 Ft**, körülbelül 75 perc alatt.
 
@@ -105,3 +107,7 @@ Nem ajánlott. A hormonális változás miatt az eredmény kiszámíthatatlan, e
 A koreai szempilla lifting festéssel együtt 12 000 Ft, körülbelül 75 perc. A tételes árlista a [szempilla lifting árak](/szempilla-lifting-zuglo/) oldalon van.
 
 Ha a lifting és a festés között döntenél, segít a [szempilla lifting vagy festés](/blog/szempilla-lifting-vagy-festes/) cikk; az eredmény megőrzéséhez pedig az [utóápolási útmutatót](/blog/szempilla-lifting-utoapolas/) érdemes elolvasnod.
+
+## Koreai szempilla lifting Zuglóban — így foglalhatsz
+
+A szalon Zuglóban, a XIV. kerületben van: **1149 Budapest, Egressy út 16.** Időpontot online foglalhatsz, a nap bármely szakában. Kártyaadat nem kell hozzá, a helyszínen fizetsz, és 24 órával előtte díjmentesen lemondhatod.

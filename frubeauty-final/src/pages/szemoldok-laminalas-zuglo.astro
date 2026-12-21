@@ -24,6 +24,7 @@ import { CookieBanner } from '../components/CookieBanner';
 import { HeroMedia } from '../components/HeroMedia';
 import { PriceList } from '../components/PriceList';
 import { siteConfig, relFor, PRICE_VALID_UNTIL } from '../config/site';
+import { OFFERS } from '../config/offers';
 import { videoObjectSchema } from '../config/videos';
 
 const services = [
@@ -338,11 +339,20 @@ const breadcrumbSchema = {
 // (a SERP-ben "Szemöldök laminálás Budapest 5,0 – 11.000 Ft - frubeauty" jelenik meg),
 // vagyis elpazarolt karakterhely volt. Helyette a második földrajzi kulcsszó (Zugló)
 // áll ott. Az értékelés a meta description-ben és a schemában marad.
+//
+// 2026-12-21 OpenSEO kulcsszó-audit — az oldal szerepe: HELYI FOGLALÁS. A title végéről
+// a márkanév helyére az „időpontfoglalás” került (a Google a webhely nevét a találat
+// fölé amúgy is kiírja). A „Szemöldök laminálás Budapest, Zugló” elöl betűre változatlan:
+// erre áll az oldal a 6. helyen (176 megj., GSC 09-18 – 12-18). Az audit vázlata
+// („… Budapesten, Zuglóban – árak és időpontfoglalás”) 66 karakter / ~624 px, a keresőben
+// épp a foglalás szót vágná le; az „árak” szó helyett pedig maga az ár áll itt, mert az
+// „árak” keresést a blogcikk viszi (lásd az ár-szekció kommentjét lejjebb).
+// 2027-01-05-én a title-ben és a descriptionben is CSAK a szám cserélődik.
 ---
 
 <Layout
-  title="Szemöldök laminálás Budapest, Zugló – 11.000 Ft | FRUBEAUTY"
-  description="Laminált szemöldök Budapesten, a XIV. kerületben: laminálás formázással és festéssel 11.000 Ft, kb. 60 perc, 6 hétig tartós. ★5,0 · 80+ Google-értékelés."
+  title="Szemöldök laminálás Budapest, Zugló: 11.000 Ft, időpontfoglalás"
+  description="Laminált szemöldök Budapesten, a XIV. kerületben: laminálás formázással és festéssel 11.000 Ft, kb. 60 perc, 6 hétig tart. Foglalj online! ★5,0 · 80+ értékelés."
   additionalSchemas={[faqSchema, serviceSchema, howToSchema, ...videoSchemas, breadcrumbSchema]}
   preloadImage="/media/szemoldok-laminalas-munkakozben-budapest-egressy-ut-poster.avif"
 >
@@ -365,7 +375,7 @@ const breadcrumbSchema = {
             <span class="text-creamMute/50" aria-hidden="true">·</span>
             <a href={config.googleReviewsUrl} target="_blank" rel="noopener" class="uppercase text-creamMute hover:text-cream transition-colors">80+ Google-értékelés →</a>
           </div>
-          <p class="mt-6 text-base sm:text-lg text-creamSoft leading-[1.7] max-w-[58ch]">Formázással és festéssel együtt, körülbelül 60 perc, hat hétig tart. A saját szálaidat abba az irányba rögzítem, ami neked áll jól, tű nélkül, koreai technikával. Budapesten, a XIV. kerületi Egressy úton.</p>
+          <p class="mt-6 text-base sm:text-lg text-creamSoft leading-[1.7] max-w-[58ch]">Formázással és festéssel együtt, körülbelül 60 perc, hat hétig tart. A saját szálaidat abba az irányba rögzítem, ami neked áll jól, tű nélkül, koreai technikával. Zuglóban, a XIV. kerületi Egressy úton.</p>
           <div class="mt-8 sm:mt-10 flex flex-wrap items-center gap-3">
             <a href={config.booking} target="_blank" rel={relFor(config.booking)} class="fb-book inline-flex items-center justify-center rounded-full px-7 py-3.5 text-[12px] uppercase tracking-caps font-medium bg-gold text-ink hover:bg-goldSoft active:scale-[0.97] active:translate-y-px transition-colors duration-200">Időpontot foglalok</a>
             <a href="#csomagok" class="inline-flex items-center justify-center rounded-full px-7 py-3.5 text-[12px] uppercase tracking-caps font-medium border border-whisperStrong text-cream hover:bg-white/5 active:scale-[0.97] transition-colors duration-200">Árak</a>
@@ -397,6 +407,39 @@ const breadcrumbSchema = {
       { value: 'Koreai', label: 'laminálás technika' },
     ]}
   />
+
+  {/* ── Röviden: kinek való, hogyan zajlik, hogyan foglalhatsz ────────────────
+       2026-12-21, OpenSEO kulcsszó-audit. Aki a „szemöldök laminálás budapest”
+       keresésről érkezik (6. hely, 176 megj., GSC 09-18 – 12-18), foglalni akar:
+       a három foglalás előtti kérdésre itt, a hero alatt, egy helyen felelünk.
+       Ez csak a rövid válasz — a részletek lejjebb maradnak (négy lépés, csomagok,
+       GYIK), ezért ide NEM kerül ár és csomag. A H2 viszi a „Zuglóban”
+       helymegjelölést, ami a H1-ből (Budapesten) hiányzik. A Notino-tétel neve az
+       offers.ts-ből jön: ha ott átnevezed, itt is frissül. */}
+  <section class="pt-20 sm:pt-28">
+    <div class="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12">
+      <Reveal client:visible as="div" className="mb-10 sm:mb-14 max-w-2xl">
+        <h2 class="font-display font-light leading-[1.1] tracking-tight text-cream" style="font-size: clamp(1.875rem, 4vw, 3rem);">Szemöldök laminálás Zuglóban — <em class="display">röviden</em>.</h2>
+      </Reveal>
+      <Reveal client:visible as="div" className="grid md:grid-cols-3 gap-5 lg:gap-7" delay={0.05}>
+        <article class="bg-inkSoft border border-whisper rounded-3xl p-6 sm:p-7">
+          <h3 class="font-display text-lg sm:text-xl font-medium text-cream leading-snug">Kinek való?</h3>
+          <p class="mt-3 text-sm sm:text-[15px] text-creamSoft leading-[1.7]">Neked, ha a szemöldököd szálai rendezetlenül vagy lefelé nőnek, ha ritkásnak látod, vagy ha eleged van a reggeli zselézésből. Ha a szálaid maguktól is jól állnak, és csak színt meg tiszta vonalat szeretnél, elég lehet a szemöldökfestés és formázás is.</p>
+          <p class="mt-3 text-[13px] text-creamMute leading-[1.6]">Várandósság, szoptatás, ismert allergia vagy bőrpanasz esetén írj nekem foglalás előtt.</p>
+        </article>
+        <article class="bg-inkSoft border border-whisper rounded-3xl p-6 sm:p-7">
+          <h3 class="font-display text-lg sm:text-xl font-medium text-cream leading-snug">Hogyan zajlik a kezelés?</h3>
+          <p class="mt-3 text-sm sm:text-[15px] text-creamSoft leading-[1.7]">Körülbelül 60 perc, és végig csak veled foglalkozom. Megbeszéljük a formát és a festék árnyalatát, megtisztítom a szemöldököd, koreai technikával beállítom és rögzítem a szálakat, aztán jön a festés és a formázás. Nem fáj: a legtöbb vendég csukott szemmel pihen közben.</p>
+          <p class="mt-3 text-[13px] leading-[1.6]"><a href="#menete" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold transition-colors">A négy lépés részletesen</a></p>
+        </article>
+        <article class="bg-inkSoft border border-whisper rounded-3xl p-6 sm:p-7">
+          <h3 class="font-display text-lg sm:text-xl font-medium text-cream leading-snug">Hogyan foglalhatsz?</h3>
+          <p class="mt-3 text-sm sm:text-[15px] text-creamSoft leading-[1.7]">Online, a Notino foglalási oldalán, a nap bármely szakában. A listában ezt a tételt keresd: <span class="text-cream font-medium">{OFFERS['Szemöldök'].notinoHint}</span>. Kártyaadat nem kell, a helyszínen fizetsz, és 24 órával előtte díjmentesen lemondhatod. A szalon címe: {config.address}</p>
+          <p class="mt-3 text-[13px] leading-[1.6]"><a href={config.booking} target="_blank" rel={relFor(config.booking)} class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold transition-colors">Időpontot foglalok</a></p>
+        </article>
+      </Reveal>
+    </div>
+  </section>
 
   {/* ── A megközelítés ────────────────────────────────────────────────────── */}
   <section class="py-20 sm:py-28">
@@ -467,22 +510,32 @@ const breadcrumbSchema = {
   </section>
 
   {/* ── Ár-szekció ────────────────────────────────────────────────────────────
-       A H2 SZÁNDÉKOSAN tartalmazza a PONTOS "szemöldök laminálás árak" kifejezést,
-       nem csak az "ár" szót. Oka (GSC-audit, 09-15): erre a konkrét lekérdezésre
-       két saját oldal versenyzett egymással — a /blog/szemoldok-laminalas-arak-2026/
-       117 megjelenéssel a 9,9. helyen, EZ az oldal 69 megjelenéssel a 12,5.-en.
-       A /sminkes-zuglo/-n a pontos egyezésű ár-H2 mellett fordított a sorrend
-       (money page 9,2 vs blog 11,4), ezért kapja meg ugyanazt a mintát.
-       A H2-sort a Google a szakasz-egyezéshez olvassa. (Rank Pro audit, 08-28) */}
+       ELŐZMÉNY (GSC-audit, 09-15): a H2 a PONTOS "szemöldök laminálás árak"
+       kifejezést vitte, mert erre a lekérdezésre két saját oldal versenyzett — a
+       /blog/szemoldok-laminalas-arak-2026/ (117 megj., 9,9. hely) és EZ az oldal
+       (69 megj., 12,5. hely). A cél az volt, hogy a money page vegye át, ahogy a
+       /sminkes-zuglo/-n történt (Rank Pro audit, 08-28).
+
+       2026-12-21, OpenSEO kulcsszó-audit — NEM vette át. GSC 09-18 – 12-18:
+         „szemöldök laminálás árak”: a blogcikk 511 megj., 6,7. hely — ez az oldal 6 megj., 20,7. hely
+         „szemöldök laminálás ár”:   a blogcikk  70 megj., 7,2. hely — ez az oldal 22 megj., 29,4. hely
+       A Google az ár-keresésre a cikket választja, ezért a szerepek szétválnak:
+       az ÁR-TÁJÉKOZTATÓ a cikk (piaci sáv, kerületenkénti összevetés, ár-GYIK),
+       EZ az oldal a helyi foglalásé. A H2 ezért már nem a cikk kulcsszavát ismétli,
+       a szekció a saját árat mondja meg, és pontos horgonnyal a cikkre mutat.
+       Ne kerüljön vissza a pontos egyezésű "szemöldök laminálás árak" H2. */}
   <section class="py-20 sm:py-28 bg-inkSoft">
     <div class="max-w-[920px] mx-auto px-5 sm:px-8 lg:px-12">
       <Reveal client:visible as="div">
-        <h2 class="font-display font-light leading-[1.1] tracking-tight text-cream" style="font-size: clamp(1.875rem, 4vw, 3rem);">Szemöldök laminálás árak — <em class="display">11 000 Ft</em>, tételesen.</h2>
+        <h2 class="font-display font-light leading-[1.1] tracking-tight text-cream" style="font-size: clamp(1.875rem, 4vw, 3rem);">Mennyit fizetsz? <em class="display">11 000 Ft</em>, tételesen.</h2>
         <p class="mt-6 text-creamSoft text-base sm:text-lg leading-[1.75] max-w-[58ch]">
           Egy ár van, felár nincs. A <strong class="text-cream">11 000 Ft</strong>-ban benne van a konzultáció, a formázás, a laminálás és a festés — összesen körülbelül 60 perc. Ami nincs benne: semmi.
         </p>
         <p class="mt-4 text-creamSoft text-base sm:text-lg leading-[1.75] max-w-[58ch]">
           Ha festés nélkül kéred, az <strong class="text-cream">9 000 Ft</strong>. Ha a szempillát is csináltatnád ugyanabban az időpontban, a Teljes Tekintet csomag <strong class="text-cream">18 000 Ft</strong> a külön 23 000 helyett. Bármelyiket választod, az árat még azelőtt megbeszéljük, hogy hozzákezdenék.
+        </p>
+        <p class="mt-4 text-creamSoft text-base sm:text-lg leading-[1.75] max-w-[58ch]">
+          Hogy ez a budapesti mezőnyben hová esik, annak kerületenként utánanéztem: öt szalon árlistáját a <a href="/blog/szemoldok-laminalas-arak-2026/" class="text-cream underline decoration-gold/50 underline-offset-4 hover:text-gold transition-colors">szemöldök laminálás árak 2026</a> cikkben tettem egymás mellé.
         </p>
       </Reveal>
     </div>
@@ -609,7 +662,7 @@ const breadcrumbSchema = {
   </section>
 
   {/* ── A kezelés menete ──────────────────────────────────────────────────── */}
-  <section class="py-20 sm:py-28">
+  <section id="menete" class="py-20 sm:py-28">
     <div class="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12">
       <Reveal client:visible as="div" className="mb-12 sm:mb-16 max-w-2xl mx-auto text-center">
         <h2 class="font-display font-light leading-[1.1] tracking-tight text-cream" style="font-size: clamp(1.875rem, 4vw, 3rem);">Átláthatóan — <em class="display">négy lépés</em>.</h2>
