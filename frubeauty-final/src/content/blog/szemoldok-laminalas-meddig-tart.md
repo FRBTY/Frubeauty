@@ -9,8 +9,8 @@ cover: "/img/szemoldok-laminalas-budapest-egressy-ut-zuglo-munka.webp"
 coverWidth: 1100
 coverHeight: 1469
 coverAlt: "Szemöldök laminálás tartós eredménye — FRUBEAUTY Zugló"
-metaTitle: "Meddig tart a szemöldök laminálás? 4–8 hét, és ami eldönti"
-metaDescription: "Átlagosan 6 hét, de 4 és 8 hét között bármi lehet. Hogy melyik lesz a tiéd, azt főleg az első 24 óra dönti el: három szabály, zuglói gyakorlatból."
+metaTitle: "Meddig tart a szemöldök laminálás? 4 hiba az első 24 órában"
+metaDescription: "Átlagosan 6 hétig tart. Négy dolog rövidíti le az első napon: víz, dörzsölés, gőz és smink. Mit kerülj, és hány hetente érdemes ismételni?"
 ---
 
 A szemöldök laminálás eredménye átlagosan **6 hétig** tart — nagyjából addig, amíg a szemöldökszálak természetes cseréje le nem zajlik. A pontos tartósság két dolgon múlik: a saját szőrnövekedési ciklusodon, és azon, mennyire tartod be az első napok utóápolási szabályait.

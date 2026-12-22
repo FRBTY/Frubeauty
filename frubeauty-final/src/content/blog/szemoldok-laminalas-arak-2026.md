@@ -9,11 +9,11 @@ cover: "/img/szemoldok-laminalas-budapest-egressy-ut-frubeauty-munka.webp"
 coverWidth: 1200
 coverHeight: 1800
 coverAlt: "Szemöldök laminálás munka — előtte/utána, FRUBEAUTY Zugló"
-metaTitle: "Szemöldök laminálás árak 2026: mitől 7 és mitől 13 ezer?"
-metaDescription: "Budapesten a szemöldök laminálás listaára 6 800–15 000 Ft, a végösszeg 8 600–20 000 Ft. Négy tétel dönti el az árat: formázás, festés, utóápolás, időtartam."
+metaTitle: "Szemöldök laminálás árak 2026: 5 budapesti szalon ára"
+metaDescription: "Öt budapesti szalon árát hasonlítottam össze: a végösszeg 8 600–20 000 Ft. A FRUBEAUTY-nál, Zuglóban 11 000 Ft, formázással és festéssel együtt."
 ---
 
-Budapesten a szemöldök laminálás listaára **6 800 és 15 000 Ft** között mozog — a végösszeg viszont ennél feljebb is mehet, akár **20 000 Ft**-ig, és a különbség majdnem mindig ugyanabból jön: **mit számolnak külön.** A meghirdetett ár sok helyen csak maga a laminálás — a formázás és a festés külön tétel, így a végösszeg csak a székben derül ki. Nálam Zuglóban **11 000 Ft** a teljes kezelés, és mind a három benne van. Lent tételesen: mi tartozik az árba, mire kérdezz rá, ha valahol feltűnően olcsó, és mikor elég az 5 000 Ft-os változat.
+Budapesten a szemöldök laminálás listaára **6 800 és 15 000 Ft** között mozog — a végösszeg viszont ennél feljebb is mehet, akár **20 000 Ft**-ig, és a különbség majdnem mindig ugyanabból jön: **mit számolnak külön.** A meghirdetett ár sok helyen csak maga a laminálás — a formázás és a festés külön tétel, így a végösszeg csak a székben derül ki. A FRUBEAUTY-nál, Zuglóban **11 000 Ft** a teljes kezelés, és mind a három benne van. Lent tételesen: mi tartozik az árba, mire kérdezz rá, ha valahol feltűnően olcsó, és mikor elég a 6 000 Ft-os változat.
 
 Ez a cikk az árakról szól. Ha maga a kezelés érdekel — kinek való, hogyan zajlik a 60 perc, és hogyan foglalhatsz időpontot —, azt a [szemöldök laminálás Budapesten, Zuglóban](/szemoldok-laminalas-zuglo/) oldalon találod.
 
@@ -47,7 +47,7 @@ Az „átlagár" félrevezető, mert a kerületek között több mint kétszeres
 |---|---|---|---|
 | XIII. (Váci út) | laminálás + festés | 6 800 Ft | **8 600 Ft** — a formázás külön 1 800 Ft |
 | III. (Zápor utca) | csak laminálás | 7 500 Ft | **10 500 Ft** — csomagban a szedés és a festés |
-| **XIV. (Zugló) — nálam** | **minden benne** | **11 000 Ft** | **11 000 Ft** |
+| **XIV. (Zugló) — FRUBEAUTY** | **minden benne** | **11 000 Ft** | **11 000 Ft** |
 | IX. (Ferenc tér) | laminálás + szedés | 12 000 Ft | **14 000 Ft** — festéssel együtt |
 | XI. (Sasad) | csak laminálás | 15 000 Ft | **20 000 Ft** — komplett kezelés |
 
